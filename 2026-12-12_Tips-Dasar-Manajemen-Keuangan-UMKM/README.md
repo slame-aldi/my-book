@@ -1,26 +1,34 @@
 # Tips Dasar Manajemen Keuangan UMKM
 
-- **Tanggal produksi:** 2026-12-12
+- **Tanggal produksi/revisi:** 2026-12-12
 - **Subjudul:** Solusi Keuangan Anti Rugi Bisa Diaplikasi di Semua Bidang Usaha
 - **Penulis:** Aldian Syahputra
 - **Penerbit:** IdeBisnisPro
-- **Target:** 30 halaman
-- **Status PDF:** jumlah halaman pada berkas produksi lokal telah diverifikasi 30 halaman.
-- **Status IBES:** draft produksi; belum dinyatakan Premium/Layak Jual.
+- **Target awal:** 30 halaman
+- **Status:** Revisi naskah dan worksheet sudah disimpan; belum lulus audit akhir IBES.
 
 ## Berkas di repositori
 
 | Berkas | Status |
 |---|---|
+| README.md | Tersimpan |
 | METADATA.txt | Tersimpan |
-| LAPORAN_IBES.txt | Tersimpan |
-| EBOOK.html | Menunggu unggah |
-| EBOOK_PRINT.html | Menunggu unggah |
-| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | Menunggu unggah |
-| COVER_EBOOK.png | Menunggu unggah |
+| LAPORAN_IBES.txt | Diperbarui |
+| EBOOK.html | Revisi tersimpan |
+| EBOOK_PRINT.html | Revisi tersimpan |
+| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | Belum dibuat ulang dari revisi HTML |
+| COVER_EBOOK.png | Belum diperbarui/diverifikasi |
 
-## Catatan status
+## Ringkasan revisi
 
-Metadata produk dan laporan IBES sudah dimasukkan ke folder ini. Empat artefak utama (dua HTML, PDF, dan cover PNG) belum berhasil ditransfer ke repositori pada tahap ini. Berkas lokalnya tersedia, tetapi belum boleh dianggap sebagai berkas yang sudah tersimpan di GitHub.
+Dua temuan tes pengguna menjadi fokus:
+1. Kepadatan materi kurang — materi diperluas dengan penjelasan, contoh, tabel, rumus, simulasi, pengendalian, dan rencana aksi.
+2. Worksheet berantakan — ditata ulang menjadi tujuh lembar praktik dengan instruksi, ruang pengisian, tabel, dan pemisahan bagian yang jelas.
 
-Status kelayakan jual tetap **DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM / LAYAK JUAL**. Temuan utama: kepadatan halaman contoh belum mencapai target IBES 80%, logo/tagline resmi belum diterapkan, profil penulis belum lengkap, dan audit independen serta uji cetak lintas platform belum dilakukan.
+Struktur bab, identitas judul/subjudul/penulis, dan gaya desain biru/navy dipertahankan.
+
+## Tahap berikutnya
+
+Render HTML ke PDF, periksa tampilan setiap halaman, ukur kepadatan area isi minimal 80%, periksa pemotongan tabel/worksheet, lalu lakukan audit independen. Jangan menyatakan Premium/Layak Jual sebelum seluruh Critical Gate IBES lulus.
+
+Folder ini belum dinyatakan sebagai produk final siap jual.
