@@ -5,20 +5,22 @@
 - **Penulis:** Aldian Syahputra
 - **Penerbit:** IdeBisnisPro
 - **Target:** 30 halaman
-- **Status PDF:** jumlah halaman telah diverifikasi 30 halaman.
+- **Status PDF:** jumlah halaman pada berkas produksi lokal telah diverifikasi 30 halaman.
 - **Status IBES:** draft produksi; belum dinyatakan Premium/Layak Jual.
 
-## Berkas produksi
+## Berkas di repositori
 
-| Berkas | Keterangan |
+| Berkas | Status |
 |---|---|
-| EBOOK.html | HTML digital dengan daftar isi dan struktur semantik |
-| EBOOK_PRINT.html | HTML versi cetak A4 |
-| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | PDF A4, 30 halaman |
-| COVER_EBOOK.png | Sampul produk |
-| METADATA.txt | Deskripsi, daftar isi ringkas, dan kata kunci SEO |
-| LAPORAN_IBES.txt | Hasil pemeriksaan dan status Critical Gate |
+| METADATA.txt | Tersimpan |
+| LAPORAN_IBES.txt | Tersimpan |
+| EBOOK.html | Menunggu unggah |
+| EBOOK_PRINT.html | Menunggu unggah |
+| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | Menunggu unggah |
+| COVER_EBOOK.png | Menunggu unggah |
 
 ## Catatan status
 
-Folder arsip tanggal ini dibuat sebagai indeks produksi. Berkas biner (PDF dan PNG) serta file HTML lengkap belum diunggah pada commit ini; README ini tidak menyatakan bahwa berkas tersebut sudah tersimpan di repositori. Salinan hasil produksi tersedia pada lampiran percakapan ini.
+Metadata produk dan laporan IBES sudah dimasukkan ke folder ini. Empat artefak utama (dua HTML, PDF, dan cover PNG) belum berhasil ditransfer ke repositori pada tahap ini. Berkas lokalnya tersedia, tetapi belum boleh dianggap sebagai berkas yang sudah tersimpan di GitHub.
+
+Status kelayakan jual tetap **DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM / LAYAK JUAL**. Temuan utama: kepadatan halaman contoh belum mencapai target IBES 80%, logo/tagline resmi belum diterapkan, profil penulis belum lengkap, dan audit independen serta uji cetak lintas platform belum dilakukan.
