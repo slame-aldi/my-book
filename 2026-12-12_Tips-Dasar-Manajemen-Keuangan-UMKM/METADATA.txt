@@ -3,7 +3,7 @@ SUBJUDUL: Solusi Keuangan Anti Rugi Bisa Diaplikasi di Semua Bidang Usaha
 PENULIS: Aldian Syahputra
 PENERBIT: IdeBisnisPro
 TARGET JUMLAH HALAMAN PDF: 30 halaman A4 termasuk cover dan penutup
-JUMLAH HALAMAN AKTUAL: Belum diverifikasi; lihat PDF_PAGE_COUNT.txt setelah workflow render berhasil
+JUMLAH HALAMAN AKTUAL: 30 halaman A4 (terverifikasi melalui PDF_PAGE_COUNT.txt; status PASS)
 FORMAT PRODUK: HTML digital, HTML cetak A4, PDF, cover terpisah, metadata, laporan IBES
 DESKRIPSI SINGKAT:
 Panduan praktis bagi pemilik UMKM untuk memisahkan uang pribadi dan usaha, mencatat transaksi, menghitung biaya dan harga jual, memahami laba dan BEP, mengelola arus kas, stok, piutang, utang, serta melakukan evaluasi keuangan. Dilengkapi simulasi usaha, studi kasus lintas bidang, checklist pengendalian, rencana aksi 30 hari, dan tujuh worksheet.
