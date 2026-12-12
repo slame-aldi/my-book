@@ -6,7 +6,7 @@
 - **Penulis:** Aldian Syahputra
 - **Penerbit:** IdeBisnisPro
 - **Target PDF:** tepat 30 halaman A4, termasuk cover dan penutup
-- **Status:** Revisi materi dan layout tersimpan; PDF aktual dan audit visual menunggu hasil render otomatis.
+- **Status:** PDF A4 berhasil dibuat dan terverifikasi tepat 30 halaman; audit visual dan kelulusan IBES masih menunggu pemeriksaan seluruh halaman.
 
 ## Berkas di repositori
 
@@ -14,8 +14,8 @@
 |---|---|
 | EBOOK.html | Revisi materi diperluas tersimpan |
 | EBOOK_PRINT.html | Revisi materi dan aturan cetak A4 tersimpan |
-| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | Menunggu hasil render otomatis |
-| PDF_PAGE_COUNT.txt | Dibuat oleh workflow setelah render berhasil |
+| EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf | Tersimpan; 30 halaman A4 terverifikasi |
+| PDF_PAGE_COUNT.txt | PASS — 30 halaman aktual, target 30 |
 | COVER_EBOOK.png | Belum diperbarui/diverifikasi |
 | METADATA.txt | Diperbarui |
 | LAPORAN_IBES.txt | Diperbarui |
@@ -37,4 +37,4 @@
 
 Workflow GitHub Actions `.github/workflows/build-umkm-ebook-pdf.yml` disiapkan untuk merender EBOOK_PRINT.html menjadi PDF A4, menghitung halaman PDF aktual, dan mencatat hasilnya. Workflow menetapkan status PASS hanya jika jumlah halaman tepat 30.
 
-**Catatan:** sampai hasil workflow dan pemeriksaan visual tersedia, jumlah halaman, kepadatan 80%, serta kerapian seluruh worksheet berstatus BELUM TERVERIFIKASI. Produk belum dinyatakan lulus IBES atau siap jual.
+**Hasil render:** PDF aktual berhasil dibuat oleh GitHub Actions dan dihitung 30 halaman A4 (PASS). Kepadatan 80%, kerapian semua worksheet, watermark/footer per halaman, serta pemeriksaan visual seluruh halaman masih BELUM TERVERIFIKASI. Produk belum dinyatakan lulus IBES atau siap jual.
