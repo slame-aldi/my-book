@@ -25,7 +25,7 @@ Dua temuan tes pengguna menjadi fokus:
 1. Kepadatan materi kurang — materi diperluas dengan penjelasan, contoh, tabel, rumus, simulasi, pengendalian, dan rencana aksi.
 2. Worksheet berantakan — ditata ulang menjadi tujuh lembar praktik dengan instruksi, ruang pengisian, tabel, dan pemisahan bagian yang jelas.
 
-Struktur bab, identitas judul/subjudul/penulis, dan gaya desain biru/navy dipertahankan.
+Struktur bab, identitas judul/subjudul/penulis, dan gaya desain biru/navy dipertahankan. Biografi penulis dari berkas `biografi aldian syahputra.md` di repositori utama juga sudah dimasukkan ke kedua HTML.
 
 ## Tahap berikutnya
 
