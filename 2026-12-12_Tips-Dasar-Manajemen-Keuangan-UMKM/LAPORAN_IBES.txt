@@ -1,0 +1,60 @@
+LAPORAN IBES — STATUS PRODUKSI DAN PEMERIKSAAN TEKNIS
+Judul: Tips Dasar Manajemen Keuangan UMKM
+Subjudul: Solusi Keuangan Anti Rugi Bisa Diaplikasi di Semua Bidang Usaha
+Penulis: Aldian Syahputra
+Penerbit: IdeBisnisPro
+Standar: IBES v1.0 — HTML Ebook Profesional.md
+Tanggal: 12 Desember 2026
+
+BERKAS YANG DIBUAT
+1. EBOOK.html — versi digital dengan struktur semantik dan daftar isi internal.
+2. EBOOK_PRINT.html — versi HTML dengan CSS cetak A4 dan page-break.
+3. EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf — PDF A4.
+4. COVER_EBOOK.png — sampul PNG.
+5. METADATA.txt — metadata produk dan kata kunci.
+6. LAPORAN_IBES.txt — laporan ini.
+
+PEMERIKSAAN TEKNIS YANG TELAH DILAKUKAN
+- PDF berhasil dibuka dan diekstrak teksnya menggunakan pemeriksa PDF.
+- Jumlah halaman PDF aktual: 30 halaman.
+- Ukuran halaman: A4.
+- Teks terdeteksi pada seluruh 30 halaman.
+- Struktur HTML memuat 30 bagian halaman dan navigasi daftar isi.
+- Naskah mencakup pencatatan, pemisahan uang, HPP, harga jual, laba, BEP, arus kas, stok, piutang, utang, evaluasi, pajak, worksheet, dan rencana aksi.
+- Sampul telah diberi tipografi judul, subjudul, penulis, dan identitas IdeBisnisPro.
+
+SELF AUDIT — TEMUAN
+- Kerangka sesuai persetujuan pengguna: LULUS.
+- Target 30 halaman PDF: LULUS.
+- Contoh angka diposisikan sebagai simulasi: LULUS.
+- Omzet, laba, dan arus kas dibedakan: LULUS.
+- Rumus BEP disertai asumsi satu produk: LULUS.
+- Pembahasan pajak menyertakan peringatan untuk memeriksa kelayakan sesuai bentuk wajib pajak: LULUS.
+- Referensi lembaga resmi dicantumkan: LULUS.
+- Pemeriksaan visual contoh halaman PDF menemukan area isi masih terlalu renggang untuk memenuhi target kepadatan 80%: GAGAL.
+- Biodata penulis masih generik karena data biografi belum disediakan: BELUM LENGKAP.
+- Logo resmi asli IdeBisnisPro dan tagline visual persis sesuai aset pengguna belum dipasang; sampul saat ini menggunakan wordmark teks: BELUM LENGKAP.
+- HTML_PRINT belum diuji dengan mesin browser-to-PDF lintas platform: BELUM DIVERIFIKASI.
+- Audit independen editorial belum dilakukan oleh pemeriksa terpisah: BELUM DILAKUKAN.
+
+SKOR IBES
+Skor final tidak ditetapkan karena beberapa kriteria utama belum terpenuhi atau belum diverifikasi. Memberi angka kelulusan sekarang akan menyesatkan.
+
+CRITICAL GATE
+1. Seluruh bab selesai: LULUS untuk cakupan naskah saat ini.
+2. Tidak ada kesalahan substansial: BELUM LULUS — menunggu audit independen.
+3. Tidak ada referensi fiktif: LULUS berdasarkan pemeriksaan daftar sumber yang dicantumkan.
+4. Kepadatan halaman isi minimal 80%: GAGAL pada contoh halaman yang diperiksa.
+5. Nomor halaman benar: LULUS untuk nomor halaman PDF yang tercetak berurutan; pemeriksaan seluruh halaman visual belum dilakukan.
+6. Daftar isi sesuai: LULUS untuk struktur bab HTML; nomor halaman PDF belum ditampilkan pada daftar isi.
+7. Watermark setiap halaman: DIBUAT pada halaman isi PDF; pemeriksaan visual seluruh halaman belum dilakukan.
+8. Footer IdeBisnisPro: DIBUAT pada halaman isi PDF; pemeriksaan visual seluruh halaman belum dilakukan.
+9. HTML dapat dibuka: FILE HTML terbentuk; uji browser lintas platform belum dilakukan.
+10. Versi cetak bebas kerusakan layout: BELUM DIVERIFIKASI.
+
+KEPUTUSAN
+STATUS: DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM / LAYAK JUAL.
+Alasan: Critical Gate kepadatan halaman gagal, audit independen belum dilakukan, dan aset merek serta biodata penulis belum lengkap.
+Rekomendasi revisi: perluas isi per halaman dengan tabel kerja, studi kasus, contoh pencatatan, dan lembar praktik; pasang logo resmi dan tagline asli; lengkapi profil penulis; kemudian jalankan audit visual seluruh halaman serta audit independen final.
+
+Catatan: jumlah halaman PDF telah diverifikasi tepat 30. Status kelayakan jual tidak disimpulkan hanya dari jumlah halaman atau keberadaan file.
