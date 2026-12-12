@@ -15,6 +15,7 @@ PERUBAHAN YANG DILAKUKAN
 4. Worksheet ditata ulang dengan instruksi, identitas lembar, ruang tulis, tabel yang lebih terstruktur, dan tujuh lembar praktik: profil usaha, buku kas, HPP, harga dan margin, proyeksi kas, stok/piutang/utang, serta evaluasi bulanan.
 5. CSS responsif dan aturan cetak A4 ditambahkan, termasuk penghindaran pemotongan tabel dan worksheet pada pergantian halaman.
 6. Judul, subjudul, nama penulis, urutan bab, dan gaya visual biru/navy dipertahankan.
+7. Biografi penulis diambil dari berkas `biografi aldian syahputra.md` pada repositori utama dan dimasukkan ke kedua HTML.
 
 STATUS BERKAS REPOSITORI
 - EBOOK.html: tersimpan.
