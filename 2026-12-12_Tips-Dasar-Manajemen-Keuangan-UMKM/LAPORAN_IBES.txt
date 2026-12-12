@@ -1,51 +1,62 @@
-LAPORAN IBES — REVISI NASKAH DAN WORKSHEET
+LAPORAN IBES — PENGERJAAN ULANG BERDASARKAN MASTER PROMPT v2.0
 Judul: Tips Dasar Manajemen Keuangan UMKM
 Subjudul: Solusi keuangan anti rugi bisa diaplikasi di semua bidang usaha
 Penulis: Aldian Syahputra
 Penerbit: IdeBisnisPro
 Tanggal revisi: 12 Desember 2026
+Master prompt: MASTER PROMPT PRODUKSI.md — Integrated IBES v2.0
+Target: tepat 30 halaman PDF A4 termasuk cover dan penutup
 
-TUJUAN REVISI
-Menindaklanjuti hasil tes pengguna: (1) kepadatan isi dinilai kurang; (2) tampilan halaman worksheet belum layak dan berantakan. Bagian lain yang telah dinilai baik dipertahankan.
+TUJUAN
+Mengerjakan ulang ebook mengikuti kontrol jumlah halaman, standar worksheet, audit visual, dua tahap audit, dan repository-first dalam Master Prompt Produksi v2.0. Dua temuan tes sebelumnya—kepadatan isi kurang dan worksheet berantakan—tetap menjadi fokus utama.
 
 PERUBAHAN YANG DILAKUKAN
-1. EBOOK.html ditulis ulang dan disimpan langsung di repositori.
-2. EBOOK_PRINT.html ditulis ulang dan disimpan langsung di repositori.
-3. Materi diperluas dengan penjelasan siklus uang, pemisahan modal/omzet/laba/prive, bukti transaksi, pencatatan dan rekonsiliasi, klasifikasi biaya, HPP, markup vs margin, BEP beserta asumsi, proyeksi arus kas, kontrol stok, piutang/utang, indikator evaluasi, dan rencana aksi 30 hari.
-4. Worksheet ditata ulang dengan instruksi, identitas lembar, ruang tulis, tabel yang lebih terstruktur, dan tujuh lembar praktik: profil usaha, buku kas, HPP, harga dan margin, proyeksi kas, stok/piutang/utang, serta evaluasi bulanan.
-5. CSS responsif dan aturan cetak A4 ditambahkan, termasuk penghindaran pemotongan tabel dan worksheet pada pergantian halaman.
-6. Judul, subjudul, nama penulis, urutan bab, dan gaya visual biru/navy dipertahankan.
-7. Biografi penulis diambil dari berkas `biografi aldian syahputra.md` pada repositori utama dan dimasukkan ke kedua HTML.
+1. EBOOK.html diperluas dan disimpan di repositori.
+2. EBOOK_PRINT.html diperluas dan aturan cetak A4 serta worksheet diperbaiki.
+3. Bab 1 ditambah peta aliran uang dan prosedur tutup kas harian.
+4. Bab 2 ditambah metode tiga kantong uang dan simulasi batas pengambilan pemilik.
+5. Bab 3 ditambah kode kategori transaksi, contoh ringkasan laba, dan pemeriksaan mutu catatan.
+6. Bab 4 ditambah simulasi biaya lengkap, kontribusi, BEP, target laba, dan daftar uji harga.
+7. Bab 5 ditambah siklus konversi kas, proyeksi mingguan, dan aturan pemesanan stok.
+8. Bab 6 ditambah matriks risiko, uji tekanan, dan agenda rapat keuangan bulanan.
+9. Ditambahkan studi kasus usaha gorengan rumahan serta jasa desain/percetakan.
+10. Ditambahkan checklist pengendalian harian, mingguan, dan bulanan.
+11. Biografi penulis, identitas judul/subjudul, merek, dan tujuh worksheet dipertahankan.
 
-STATUS BERKAS REPOSITORI
-- EBOOK.html: tersimpan.
-- EBOOK_PRINT.html: tersimpan.
-- METADATA.txt: tersimpan (perlu diperbarui bila struktur final berubah).
-- LAPORAN_IBES.txt: tersimpan.
-- README.md folder: tersimpan.
-- PDF final: belum dibuat ulang dari HTML revisi.
-- Cover PNG: belum diperbarui/diuji terhadap sumber logo resmi.
+OTOMASI PDF
+Workflow .github/workflows/build-umkm-ebook-pdf.yml disiapkan untuk:
+- Merender EBOOK_PRINT.html dengan Chromium/Playwright.
+- Menghasilkan PDF A4.
+- Menghitung jumlah halaman aktual dengan pdf-lib.
+- Menulis PDF_PAGE_COUNT.txt.
+- Menetapkan PASS hanya jika jumlah aktual tepat 30 halaman.
+Status eksekusi workflow: BELUM TERKONFIRMASI dari sesi ini.
+PDF aktual: BELUM TERSEDIA/ BELUM DIVERIFIKASI pada saat laporan ini diperbarui.
+Jumlah halaman aktual: BELUM DIKETAHUI.
 
-HASIL PEMERIKSAAN SAAT REVISI
-- Keberadaan dua file HTML pada repositori: terkonfirmasi melalui operasi simpan.
-- Konten materi dan tujuh worksheet: tertulis pada HTML revisi.
-- Tampilan visual hasil render browser dan hasil ekspor PDF: BELUM DIVERIFIKASI.
-- Kepadatan minimal 80% pada setiap halaman isi: BELUM DIVERIFIKASI; harus diukur dari hasil render halaman, bukan jumlah teks HTML.
-- Jumlah halaman PDF 30: status lama tidak otomatis berlaku pada HTML revisi; PDF harus dibuat ulang dan jumlah aktual diperiksa.
-- Audit independen final: BELUM DILAKUKAN.
+AUDIT IBES
+A. Self Audit:
+- Penambahan materi dan struktur HTML: DILAKUKAN secara editorial.
+- Pemeriksaan akurasi seluruh materi dan referensi: BELUM SELESAI.
+- Pengujian lintas browser: BELUM DILAKUKAN.
 
-CRITICAL GATE TERKINI
-1. Seluruh bab tersedia pada naskah HTML: LULUS untuk cakupan konten yang ditulis.
-2. Tidak ada kesalahan substansial: BELUM LULUS — menunggu pemeriksaan editorial.
-3. Tidak ada referensi fiktif: BELUM DIVERIFIKASI ulang pada revisi ini.
-4. Kepadatan halaman isi minimal 80%: BELUM DIVERIFIKASI.
-5. Nomor halaman benar: BELUM DIVERIFIKASI pada PDF hasil revisi.
-6. Daftar isi dan navigasi bab: LULUS pada struktur HTML.
-7. Watermark pada setiap halaman: BELUM DIVERIFIKASI.
-8. Footer IdeBisnisPro pada setiap halaman: BELUM DIVERIFIKASI.
-9. HTML dapat disimpan dan dibaca sebagai dokumen: LULUS secara struktur; uji lintas browser belum dilakukan.
-10. Versi cetak bebas kerusakan layout: BELUM DIVERIFIKASI melalui hasil render.
+B. Independent Final Audit:
+- Belum dilakukan karena PDF hasil render belum tersedia untuk diperiksa secara visual.
 
-KEPUTUSAN
-STATUS: REVISI NASKAH TERSIMPAN — BELUM DINYATAKAN LULUS IBES / PREMIUM LAYAK JUAL.
-Dua kelemahan yang dilaporkan telah ditangani pada struktur materi dan desain worksheet. Kelulusan baru dapat diputuskan setelah render visual semua halaman, pengukuran kepadatan, pembuatan PDF baru, serta audit independen.
+CRITICAL GATE
+1. Materi dan bab: LULUS untuk cakupan naskah yang tersedia; pemeriksaan editorial final masih diperlukan.
+2. Tidak ada kesalahan substansial: BELUM TERVERIFIKASI.
+3. Referensi tidak fiktif dan akurat: BELUM TERVERIFIKASI.
+4. Target tepat 30 halaman PDF: BELUM TERVERIFIKASI.
+5. Kepadatan minimal 80% pada halaman materi: BELUM TERVERIFIKASI.
+6. Daftar isi sesuai halaman PDF: BELUM TERVERIFIKASI.
+7. Nomor halaman: BELUM TERVERIFIKASI.
+8. Watermark pada setiap halaman: BELUM TERVERIFIKASI.
+9. Footer pada setiap halaman: BELUM TERVERIFIKASI.
+10. HTML dapat dibuka pada browser: BELUM DIUJI ulang.
+11. Worksheet dan tabel bebas tumpang tindih/pemotongan: BELUM TERVERIFIKASI melalui render visual.
+12. Cover PNG terpisah: BELUM DIPERBARUI/DIVERIFIKASI.
+
+KEPUTUSAN SEMENTARA
+STATUS: REVISI MATERI TERSIMPAN — BELUM LULUS IBES / BELUM DINYATAKAN PREMIUM LAYAK JUAL.
+Tidak ada klaim bahwa target 30 halaman, kepadatan 80%, atau layout worksheet telah lulus sebelum PDF aktual dirender, dihitung, dan seluruh halaman diperiksa secara visual.
