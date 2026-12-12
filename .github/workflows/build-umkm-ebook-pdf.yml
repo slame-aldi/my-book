@@ -1,0 +1,68 @@
+name: Build UMKM Ebook PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/EBOOK_PRINT.html'
+      - '.github/workflows/build-umkm-ebook-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Playwright and PDF tools
+        run: |
+          npm install playwright pdf-lib
+          npx playwright install --with-deps chromium
+
+      - name: Render A4 PDF and audit page count
+        run: |
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const { PDFDocument } = require('pdf-lib');
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+            const file = require('path').resolve('2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/EBOOK_PRINT.html');
+            await page.goto('file://' + file, { waitUntil: 'load' });
+            await page.emulateMedia({ media: 'print' });
+            await page.pdf({
+              path: '2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf',
+              format: 'A4',
+              printBackground: true,
+              preferCSSPageSize: true,
+              displayHeaderFooter: false
+            });
+            await browser.close();
+            const bytes = fs.readFileSync('2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf');
+            const pdf = await PDFDocument.load(bytes);
+            const count = pdf.getPageCount();
+            fs.writeFileSync('2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/PDF_PAGE_COUNT.txt',
+              'PDF page count: ' + count + '\nTarget: 30\nStatus: ' + (count === 30 ? 'PASS' : 'FAIL') + '\n');
+            console.log('ACTUAL_PDF_PAGE_COUNT=' + count);
+            if (count !== 30) process.exitCode = 2;
+          })().catch(e => { console.error(e); process.exit(1); });
+          NODE
+
+      - name: Commit generated PDF and page-count report
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf 2026-12-12_Tips-Dasar-Manajemen-Keuangan-UMKM/PDF_PAGE_COUNT.txt
+          git commit -m "Build UMKM ebook PDF and record verified page count" || echo "No changes to commit"
+          git push
