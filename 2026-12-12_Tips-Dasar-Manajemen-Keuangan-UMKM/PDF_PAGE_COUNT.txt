@@ -1,0 +1,3 @@
+PDF page count: 30
+Target: 30
+Status: PASS
