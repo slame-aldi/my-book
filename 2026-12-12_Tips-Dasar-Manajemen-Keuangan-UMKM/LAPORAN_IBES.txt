@@ -1,60 +1,50 @@
-LAPORAN IBES — STATUS PRODUKSI DAN PEMERIKSAAN TEKNIS
+LAPORAN IBES — REVISI NASKAH DAN WORKSHEET
 Judul: Tips Dasar Manajemen Keuangan UMKM
-Subjudul: Solusi Keuangan Anti Rugi Bisa Diaplikasi di Semua Bidang Usaha
+Subjudul: Solusi keuangan anti rugi bisa diaplikasi di semua bidang usaha
 Penulis: Aldian Syahputra
 Penerbit: IdeBisnisPro
-Standar: IBES v1.0 — HTML Ebook Profesional.md
-Tanggal: 12 Desember 2026
+Tanggal revisi: 12 Desember 2026
 
-BERKAS YANG DIBUAT
-1. EBOOK.html — versi digital dengan struktur semantik dan daftar isi internal.
-2. EBOOK_PRINT.html — versi HTML dengan CSS cetak A4 dan page-break.
-3. EBOOK_Tips_Dasar_Manajemen_Keuangan_UMKM.pdf — PDF A4.
-4. COVER_EBOOK.png — sampul PNG.
-5. METADATA.txt — metadata produk dan kata kunci.
-6. LAPORAN_IBES.txt — laporan ini.
+TUJUAN REVISI
+Menindaklanjuti hasil tes pengguna: (1) kepadatan isi dinilai kurang; (2) tampilan halaman worksheet belum layak dan berantakan. Bagian lain yang telah dinilai baik dipertahankan.
 
-PEMERIKSAAN TEKNIS YANG TELAH DILAKUKAN
-- PDF berhasil dibuka dan diekstrak teksnya menggunakan pemeriksa PDF.
-- Jumlah halaman PDF aktual: 30 halaman.
-- Ukuran halaman: A4.
-- Teks terdeteksi pada seluruh 30 halaman.
-- Struktur HTML memuat 30 bagian halaman dan navigasi daftar isi.
-- Naskah mencakup pencatatan, pemisahan uang, HPP, harga jual, laba, BEP, arus kas, stok, piutang, utang, evaluasi, pajak, worksheet, dan rencana aksi.
-- Sampul telah diberi tipografi judul, subjudul, penulis, dan identitas IdeBisnisPro.
+PERUBAHAN YANG DILAKUKAN
+1. EBOOK.html ditulis ulang dan disimpan langsung di repositori.
+2. EBOOK_PRINT.html ditulis ulang dan disimpan langsung di repositori.
+3. Materi diperluas dengan penjelasan siklus uang, pemisahan modal/omzet/laba/prive, bukti transaksi, pencatatan dan rekonsiliasi, klasifikasi biaya, HPP, markup vs margin, BEP beserta asumsi, proyeksi arus kas, kontrol stok, piutang/utang, indikator evaluasi, dan rencana aksi 30 hari.
+4. Worksheet ditata ulang dengan instruksi, identitas lembar, ruang tulis, tabel yang lebih terstruktur, dan tujuh lembar praktik: profil usaha, buku kas, HPP, harga dan margin, proyeksi kas, stok/piutang/utang, serta evaluasi bulanan.
+5. CSS responsif dan aturan cetak A4 ditambahkan, termasuk penghindaran pemotongan tabel dan worksheet pada pergantian halaman.
+6. Judul, subjudul, nama penulis, urutan bab, dan gaya visual biru/navy dipertahankan.
 
-SELF AUDIT — TEMUAN
-- Kerangka sesuai persetujuan pengguna: LULUS.
-- Target 30 halaman PDF: LULUS.
-- Contoh angka diposisikan sebagai simulasi: LULUS.
-- Omzet, laba, dan arus kas dibedakan: LULUS.
-- Rumus BEP disertai asumsi satu produk: LULUS.
-- Pembahasan pajak menyertakan peringatan untuk memeriksa kelayakan sesuai bentuk wajib pajak: LULUS.
-- Referensi lembaga resmi dicantumkan: LULUS.
-- Pemeriksaan visual contoh halaman PDF menemukan area isi masih terlalu renggang untuk memenuhi target kepadatan 80%: GAGAL.
-- Biodata penulis masih generik karena data biografi belum disediakan: BELUM LENGKAP.
-- Logo resmi asli IdeBisnisPro dan tagline visual persis sesuai aset pengguna belum dipasang; sampul saat ini menggunakan wordmark teks: BELUM LENGKAP.
-- HTML_PRINT belum diuji dengan mesin browser-to-PDF lintas platform: BELUM DIVERIFIKASI.
-- Audit independen editorial belum dilakukan oleh pemeriksa terpisah: BELUM DILAKUKAN.
+STATUS BERKAS REPOSITORI
+- EBOOK.html: tersimpan.
+- EBOOK_PRINT.html: tersimpan.
+- METADATA.txt: tersimpan (perlu diperbarui bila struktur final berubah).
+- LAPORAN_IBES.txt: tersimpan.
+- README.md folder: tersimpan.
+- PDF final: belum dibuat ulang dari HTML revisi.
+- Cover PNG: belum diperbarui/diuji terhadap sumber logo resmi.
 
-SKOR IBES
-Skor final tidak ditetapkan karena beberapa kriteria utama belum terpenuhi atau belum diverifikasi. Memberi angka kelulusan sekarang akan menyesatkan.
+HASIL PEMERIKSAAN SAAT REVISI
+- Keberadaan dua file HTML pada repositori: terkonfirmasi melalui operasi simpan.
+- Konten materi dan tujuh worksheet: tertulis pada HTML revisi.
+- Tampilan visual hasil render browser dan hasil ekspor PDF: BELUM DIVERIFIKASI.
+- Kepadatan minimal 80% pada setiap halaman isi: BELUM DIVERIFIKASI; harus diukur dari hasil render halaman, bukan jumlah teks HTML.
+- Jumlah halaman PDF 30: status lama tidak otomatis berlaku pada HTML revisi; PDF harus dibuat ulang dan jumlah aktual diperiksa.
+- Audit independen final: BELUM DILAKUKAN.
 
-CRITICAL GATE
-1. Seluruh bab selesai: LULUS untuk cakupan naskah saat ini.
-2. Tidak ada kesalahan substansial: BELUM LULUS — menunggu audit independen.
-3. Tidak ada referensi fiktif: LULUS berdasarkan pemeriksaan daftar sumber yang dicantumkan.
-4. Kepadatan halaman isi minimal 80%: GAGAL pada contoh halaman yang diperiksa.
-5. Nomor halaman benar: LULUS untuk nomor halaman PDF yang tercetak berurutan; pemeriksaan seluruh halaman visual belum dilakukan.
-6. Daftar isi sesuai: LULUS untuk struktur bab HTML; nomor halaman PDF belum ditampilkan pada daftar isi.
-7. Watermark setiap halaman: DIBUAT pada halaman isi PDF; pemeriksaan visual seluruh halaman belum dilakukan.
-8. Footer IdeBisnisPro: DIBUAT pada halaman isi PDF; pemeriksaan visual seluruh halaman belum dilakukan.
-9. HTML dapat dibuka: FILE HTML terbentuk; uji browser lintas platform belum dilakukan.
-10. Versi cetak bebas kerusakan layout: BELUM DIVERIFIKASI.
+CRITICAL GATE TERKINI
+1. Seluruh bab tersedia pada naskah HTML: LULUS untuk cakupan konten yang ditulis.
+2. Tidak ada kesalahan substansial: BELUM LULUS — menunggu pemeriksaan editorial.
+3. Tidak ada referensi fiktif: BELUM DIVERIFIKASI ulang pada revisi ini.
+4. Kepadatan halaman isi minimal 80%: BELUM DIVERIFIKASI.
+5. Nomor halaman benar: BELUM DIVERIFIKASI pada PDF hasil revisi.
+6. Daftar isi dan navigasi bab: LULUS pada struktur HTML.
+7. Watermark pada setiap halaman: BELUM DIVERIFIKASI.
+8. Footer IdeBisnisPro pada setiap halaman: BELUM DIVERIFIKASI.
+9. HTML dapat disimpan dan dibaca sebagai dokumen: LULUS secara struktur; uji lintas browser belum dilakukan.
+10. Versi cetak bebas kerusakan layout: BELUM DIVERIFIKASI melalui hasil render.
 
 KEPUTUSAN
-STATUS: DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM / LAYAK JUAL.
-Alasan: Critical Gate kepadatan halaman gagal, audit independen belum dilakukan, dan aset merek serta biodata penulis belum lengkap.
-Rekomendasi revisi: perluas isi per halaman dengan tabel kerja, studi kasus, contoh pencatatan, dan lembar praktik; pasang logo resmi dan tagline asli; lengkapi profil penulis; kemudian jalankan audit visual seluruh halaman serta audit independen final.
-
-Catatan: jumlah halaman PDF telah diverifikasi tepat 30. Status kelayakan jual tidak disimpulkan hanya dari jumlah halaman atau keberadaan file.
+STATUS: REVISI NASKAH TERSIMPAN — BELUM DINYATAKAN LULUS IBES / PREMIUM LAYAK JUAL.
+Dua kelemahan yang dilaporkan telah ditangani pada struktur materi dan desain worksheet. Kelulusan baru dapat diputuskan setelah render visual semua halaman, pengukuran kepadatan, pembuatan PDF baru, serta audit independen.
