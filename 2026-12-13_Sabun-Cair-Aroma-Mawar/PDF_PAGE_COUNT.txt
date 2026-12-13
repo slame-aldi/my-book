@@ -1,0 +1,3 @@
+Target: 25 halaman A4 (termasuk cover)
+Aktual: 25 halaman
+Pemeriksaan: metadata PDF dibaca menggunakan parser PDF.
