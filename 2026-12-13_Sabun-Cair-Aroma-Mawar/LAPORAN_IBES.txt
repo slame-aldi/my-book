@@ -21,7 +21,7 @@ KONTEN DAN KENDALI MUTU
 FILE
 - EBOOK.html: versi digital, tanpa tombol cetak.
 - EBOOK_PRINT.html: versi cetak dengan tombol window.print().
-- COVER.svg: sampul vektor editorial premium dengan tipografi terkendali.
+- COVER.svg: pembungkus SVG dengan foto produk sampul, judul dan tipografi yang dapat diskalakan; foto berasal dari SplitShire dengan atribusi lisensi dicantumkan pada halaman pustaka.
 - METADATA.txt: metadata produk.
 
 STATUS QA
