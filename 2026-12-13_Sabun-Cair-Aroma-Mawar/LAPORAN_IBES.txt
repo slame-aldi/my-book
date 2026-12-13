@@ -1,32 +1,34 @@
-LAPORAN IBES — REVISI HTML-FIRST
-Judul: SABUN CAIR AROMA MAWAR
-Tanggal revisi: 13 Desember 2026
+LAPORAN REVISI STRUKTUR — SABUN CAIR AROMA MAWAR
+Tanggal revisi: 2026-12-13
+Repositori: slame-aldi/my-book
 Folder: 2026-12-13_Sabun-Cair-Aroma-Mawar/
 
-FILE:
-- EBOOK.html: versi digital murni
-- EBOOK_PRINT.html: versi browser dengan window.print()
-- COVER.svg: aset cover terpisah
-- METADATA.txt
-- LAPORAN_IBES.txt
+PERUBAHAN YANG DILAKUKAN
+1. Menghapus halaman INFORMASI PENERBITAN yang sebelumnya menjadi halaman tambahan setelah sampul.
+2. Memindahkan judul, subjudul, dan identitas penerbit ke halaman Hak Cipta, Disclaimer & Keselamatan.
+3. Mempertahankan isi materi halaman berikutnya dan ID navigasi p2 sampai p25.
+4. Menyamakan perubahan pada EBOOK.html dan EBOOK_PRINT.html.
+5. Menambahkan aturan prioritas mutlak pelestarian kerangka pengguna ke MASTER PROMPT PRODUKSI.md.
 
-PERUBAHAN:
-1. Materi ditulis ulang dan diperluas untuk 25 halaman editorial.
-2. Formula syndet ditandai sebagai prototipe lab, dihitung berbasis bobot.
-3. Formula KOH menggunakan metode hitung SAP/kemurnian; contoh angka hanya ilustrasi dan bukan instruksi penimbangan.
-4. Penjelasan pH membedakan syndet dan sabun sejati; sabun kalium tidak diasamkan untuk mengejar pH kulit.
-5. Regulasi diperbarui berdasarkan PerBPOM 25/2025, PerBPOM 8/2026, PerBPOM 20/2026, dan KBLI 2025.
-6. PDF tidak lagi menjadi output wajib. Cetak/PDF dilakukan oleh pembaca melalui browser.
-7. Cover terpisah disimpan di folder repositori dan digunakan dengan path relatif.
+KERANGKA WAJIB YANG DIVERIFIKASI
+1 Sampul.
+2 Hak cipta, disclaimer, keselamatan, dan patch test.
+3 Kata pengantar dan daftar isi.
+4–6 Bab 1: peluang/pasar, dasar sabun cair termasuk syndet dan saponifikasi/Castile, GMP.
+7–11 Bab 2: peralatan, surfaktan/KOH/minyak, pelembap/pengental/pengawet, aroma mawar, supplier/COA.
+12–17 Bab 3: formula 1 syndet, proses formula 1, formula 2 KOH, proses masak/pengenceran, pengujian mutu, troubleshooting.
+18–20 Bab 4: kemasan, label, NIB/BPOM.
+21–24 Bab 5: HPP, harga/margin, branding/foto, kanal penjualan.
+25 Checklist produksi harian dan template batch record.
 
-STATUS AUDIT:
-- Struktur sumber: 25 section editorial: DIBANGUN.
-- HTML digital dan HTML cetak: DIBUAT; perlu uji lintas browser.
-- Cover SVG: DIBUAT dan tersimpan di repositori; perlu verifikasi tampilan marketplace.
-- FULL PAGE visual 95–100% per halaman: BELUM TERVERIFIKASI melalui render semua halaman.
-- Worksheet batch record tersedia; inspeksi render BELUM TERVERIFIKASI.
-- Validasi formula, challenge test, stabilitas, mikrobiologi, evaluasi keamanan: BELUM DILAKUKAN.
-- Kepatuhan legal untuk usaha spesifik: perlu konfirmasi OSS/BPOM.
-- Skor IBES final: BELUM DIBERIKAN karena audit visual dan uji teknis belum selesai.
+HASIL PEMERIKSAAN STRUKTUR HTML
+- EBOOK.html: 25 elemen section.page setelah revisi (termasuk cover).
+- EBOOK_PRINT.html: 25 elemen section.page setelah revisi (termasuk cover).
+- Isi bab 4–25 dipertahankan; tidak ada materi isi yang dihapus dalam perubahan ini.
+- Identitas halaman penerbitan digabung ke halaman 2.
+- Sinkronisasi visual, kepadatan full-page, pemenggalan cetak, dan tata letak worksheet: BELUM TERVERIFIKASI melalui render browser/PDF.
+- Validasi formula dan keamanan produk di laboratorium: BELUM TERVERIFIKASI.
+- Status kelayakan jual: PERLU REVISI / belum dinyatakan premium.
 
-KEPUTUSAN: DRAFT REVISI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL. Jangan memasarkan formula sebagai tervalidasi atau siap edar.
+CATATAN
+Pemeriksaan ini adalah audit struktur HTML, bukan bukti bahwa setiap halaman sudah memenuhi pemanfaatan 95–100% area konten atau bahwa hasil cetaknya tepat 25 lembar. Jangan menyatakan lulus visual sebelum pengujian render nyata.
