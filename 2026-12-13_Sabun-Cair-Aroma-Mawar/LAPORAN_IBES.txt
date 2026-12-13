@@ -1,0 +1,31 @@
+LAPORAN IBES — PRODUKSI EBOOK
+Judul: SABUN CAIR AROMA MAWAR
+Penulis: Tim Editorial IdeBisnisPro
+Tanggal produksi: 13 Desember 2026
+Target: 25 halaman A4 termasuk cover
+Jumlah halaman PDF aktual: 25
+Jumlah bab: 5 + pembuka/penutup
+
+SELF AUDIT:
+- Kerangka mengikuti outline pengguna.
+- Formula syndet disajikan sebagai prototipe berbasis massa; dosis pengawet/pewangi dan kompatibilitas wajib diverifikasi.
+- Formula KOH merupakan estimasi; hitung ulang SAP/kemurnian wajib dan prosedur KOH diberi peringatan keselamatan.
+- Regulasi mengacu pada sumber resmi yang tersedia per 13-12-2026.
+- HPP dan harga jual merupakan simulasi.
+
+INDEPENDENT FINAL AUDIT:
+- Jumlah halaman: SESUAI TARGET; PDF diperiksa dengan parser PDF.
+- PDF dirender menjadi contact sheet 25 halaman.
+- Pemeriksaan awal menunjukkan beberapa halaman materi masih belum mencapai kepadatan 80%; audit visual detail seluruh halaman dan worksheet belum tuntas.
+- Uji formula laboratorium, challenge test, stabilitas, mikrobiologi, dan evaluasi keamanan belum dilakukan.
+- Kesesuaian legalitas untuk model usaha tertentu perlu dikonfirmasi langsung ke OSS/BPOM.
+
+CRITICAL GATE:
+- Struktur dan jumlah halaman: LULUS.
+- Kepadatan halaman minimal 80%: GAGAL pada pemeriksaan awal.
+- Audit visual detail seluruh halaman: BELUM TERVERIFIKASI.
+- Validasi formula dan uji laboratorium: BELUM TERVERIFIKASI.
+- Kepatuhan kosmetik untuk peredaran: BELUM TERVERIFIKASI.
+
+KEPUTUSAN:
+DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL. Diperlukan pengembangan kepadatan materi, audit visual rinci, serta validasi teknis dan regulasi sebelum finalisasi komersial.
