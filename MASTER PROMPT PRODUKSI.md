@@ -507,7 +507,7 @@ Laporan produksi harus membedakan dengan tegas:
 - Diuji: aspek yang disebutkan benar-benar telah diuji.
 - Lulus: hasil pengujian memenuhi kriteria yang ditentukan.
 
-Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman, kepadatan 80%, kompatibilitas, kerapian worksheet, atau kualitas PDF tanpa bukti pemeriksaan.
+Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman, pemenuhan standar FULL PAGE 95–100%, kompatibilitas, kerapian worksheet, atau kualitas PDF tanpa bukti pemeriksaan.
 
 
 # BAGIAN 19. REVISI DAN AUDIT ULANG
