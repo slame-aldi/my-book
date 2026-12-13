@@ -1,23 +1,10 @@
 JUDUL: SABUN CAIR AROMA MAWAR
 SUBJUDUL: Panduan Praktis Memproduksi Sabun Cair Aroma Alami Skala Industri Rumah Tangga
 PENULIS: Tim Editorial IdeBisnisPro
-PENERBIT/MEREK: IdeBisnisPro
-FORMAT: HTML digital, HTML cetak, PDF A4
-TARGET HALAMAN: 25 halaman termasuk cover
-JUMLAH HALAMAN PDF AKTUAL: 25
-
-DESKRIPSI:
-Panduan praktis peluang usaha, bahan baku, peralatan, prototipe liquid syndet dan sabun kalium, proses produksi, pengujian mutu, kemasan, label, regulasi kosmetik Indonesia, HPP, harga jual, pemasaran, dan batch record.
-
-DAFTAR ISI:
-1. Potensi & dasar sabun cair (hlm. 4–6)
-2. Bahan baku & peralatan (hlm. 7–11)
-3. Formulasi & produksi (hlm. 12–17)
-4. Kemasan, label & regulasi (hlm. 18–20)
-5. Hitungan bisnis & pemasaran (hlm. 21–24)
-6. Checklist produksi & batch record (hlm. 25)
-
-KATA KUNCI SEO:
-sabun cair aroma mawar, cara membuat sabun cair, formulasi sabun cair, sabun cair UMKM, usaha sabun rumahan, liquid syndet, sabun castile, sabun cair natural, produksi kosmetik rumahan, HPP sabun cair, bisnis sabun mandi.
-
-CATATAN: Formula merupakan prototipe edukatif, bukan formula tervalidasi siap edar. Penjualan kosmetik memerlukan pemenuhan persyaratan keamanan, mutu, fasilitas, CPKB/notifikasi sesuai ketentuan, serta pengujian yang relevan.
+PENERBIT: IdeBisnisPro
+TARGET STRUKTUR: 25 halaman editorial (termasuk cover dan referensi)
+FORMAT PENYERAHAN: EBOOK.html, EBOOK_PRINT.html, COVER.svg
+DESKRIPSI: Panduan peluang usaha, bahan baku, peralatan, prototipe liquid syndet dan sabun kalium, proses produksi, pengujian mutu, kemasan, label, regulasi kosmetik Indonesia, HPP, harga jual, pemasaran, dan batch record.
+DAFTAR ISI: Pembuka & hak cipta; Bab 1 dasar dan peluang; Bab 2 bahan dan peralatan; Bab 3 formulasi dan produksi; Bab 4 kemasan, label dan regulasi; Bab 5 HPP dan pemasaran; batch record; referensi.
+KATA KUNCI SEO: sabun cair aroma mawar, formulasi sabun cair, sabun cair UMKM, usaha sabun rumahan, liquid syndet, sabun kalium, sabun castile, HPP sabun cair, bisnis kosmetik rumahan.
+CATATAN HALAMAN: 25 section editorial disusun sebagai 25 halaman cetak A4; jumlah halaman hasil dialog cetak browser dapat berubah mengikuti browser, font, skala, dan pengaturan pengguna. PDF bukan output wajib.
