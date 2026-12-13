@@ -1,10 +1,11 @@
 JUDUL: SABUN CAIR AROMA MAWAR
-SUBJUDUL: Panduan Praktis Memproduksi Sabun Cair Aroma Alami Skala Industri Rumah Tangga
-PENULIS: Tim Editorial IdeBisnisPro
+SUBJUDUL: Cara Memproduksi Sabun Cair Aroma Alami Skala Industri Rumah Tangga
+PENULIS: Aldian Syahputra (nama pena)
 PENERBIT: IdeBisnisPro
-TARGET STRUKTUR: 25 halaman editorial (termasuk cover dan referensi)
-FORMAT PENYERAHAN: EBOOK.html, EBOOK_PRINT.html, COVER.svg
-DESKRIPSI: Panduan peluang usaha, bahan baku, peralatan, prototipe liquid syndet dan sabun kalium, proses produksi, pengujian mutu, kemasan, label, regulasi kosmetik Indonesia, HPP, harga jual, pemasaran, dan batch record.
-DAFTAR ISI: Pembuka & hak cipta; Bab 1 dasar dan peluang; Bab 2 bahan dan peralatan; Bab 3 formulasi dan produksi; Bab 4 kemasan, label dan regulasi; Bab 5 HPP dan pemasaran; batch record; referensi.
-KATA KUNCI SEO: sabun cair aroma mawar, formulasi sabun cair, sabun cair UMKM, usaha sabun rumahan, liquid syndet, sabun kalium, sabun castile, HPP sabun cair, bisnis kosmetik rumahan.
-CATATAN HALAMAN: 25 section editorial disusun sebagai 25 halaman cetak A4; jumlah halaman hasil dialog cetak browser dapat berubah mengikuti browser, font, skala, dan pengaturan pengguna. PDF bukan output wajib.
+TAGLINE PENERBIT: ECOSYSTEM & EDUKASI
+JUMLAH HALAMAN: 27 halaman editorial (25 halaman sesuai kerangka asli + 2 halaman tambahan: daftar sumber pustaka dan biografi penulis)
+FORMAT: EBOOK.html (digital), EBOOK_PRINT.html (cetak), COVER.svg (sampul), METADATA.txt, LAPORAN_IBES.txt
+DESKRIPSI SINGKAT: Panduan edukatif mengenai peluang usaha sabun cair aroma mawar, bahan dan peralatan, dua jalur formulasi (liquid syndet dan sabun kalium), proses pengembangan, pengujian mutu, troubleshooting, kemasan, label, perizinan kosmetik Indonesia, HPP, harga jual, branding, pemasaran, dan batch record.
+DAFTAR ISI RINGKAS: 1 Sampul; 2 Hak cipta, disclaimer & keselamatan; 3 Kata pengantar & daftar isi; 4 peluang pasar; 5 dasar sabun & mawar; 6 GMP; 7 alat; 8 surfaktan/minyak/KOH; 9 pelembap/pengental/pH/pengawet; 10 aroma; 11 supplier/COA; 12 formula syndet; 13 proses syndet; 14 formula saponifikasi; 15 proses masak/pengenceran; 16 QC; 17 troubleshooting; 18 kemasan; 19 label; 20 perizinan; 21 HPP; 22 harga/margin; 23 branding/foto; 24 kanal penjualan; 25 checklist/batch record; 26 sumber pustaka; 27 biografi penulis.
+KATA KUNCI SEO: sabun cair aroma mawar, cara membuat sabun cair, formulasi sabun cair, sabun cair UMKM, usaha sabun rumahan, liquid syndet, sabun kalium, sabun Castile, HPP sabun cair, bisnis kosmetik rumahan, Aldian Syahputra, IdeBisnisPro.
+CATATAN KEAMANAN: Formula pada halaman 12 dan 14 merupakan contoh pengembangan/prototipe dan bukan jaminan siap edar. Formula saponifikasi memerlukan kalkulasi KOH berbasis SAP dan assay lot aktual serta verifikasi tenaga kompeten. Pengujian laboratorium, evaluasi keamanan, mutu mikrobiologi, stabilitas, dan notifikasi BPOM tetap diperlukan sebelum pemasaran.
