@@ -1,8 +1,11 @@
 # SABUN CAIR AROMA MAWAR
 
-Produksi IdeBisnisPro — 13 Desember 2026.
+Revisi HTML-first IdeBisnisPro.
 
-Target PDF: 25 halaman A4 termasuk sampul.
-Jumlah halaman aktual: 25 halaman (diperiksa dari PDF).
+- [EBOOK.html](EBOOK.html) — versi digital murni.
+- [EBOOK_PRINT.html](EBOOK_PRINT.html) — versi cetak browser (tombol Print / Save as PDF).
+- [COVER.svg](COVER.svg) — aset sampul terpisah.
+- [METADATA.txt](METADATA.txt) — metadata produk.
+- [LAPORAN_IBES.txt](LAPORAN_IBES.txt) — laporan audit dan batas pengujian.
 
-Berkas digital dan PDF final tersedia pada hasil lampiran percakapan. Status produksi: DRAFT; lihat LAPORAN_IBES.txt. Formula bersifat prototipe edukatif dan tidak boleh dipasarkan sebelum validasi keamanan, mutu, stabilitas, mikrobiologi, serta pemenuhan regulasi kosmetik.
+PDF bukan output wajib. Status: draft revisi, belum lulus audit visual/teknis dan validasi formula.
