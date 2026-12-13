@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1536" viewBox="0 0 1024 1536"><title>Sampul Sabun Cair Aroma Mawar IdeBisnisPro</title><image width="1024" height="1536" href="data:image/jpeg;base64,REPLACE_ME" preserveAspectRatio="xMidYMid meet"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1536" viewBox="0 0 1024 1536">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff9f7"/><stop offset="1" stop-color="#f4dadd"/></linearGradient>
+ <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#173b72"/><stop offset="1" stop-color="#081f4a"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ff5a91"/><stop offset="1" stop-color="#b80d52"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0a0"/><stop offset="1" stop-color="#d69a27"/></linearGradient>
+ <radialGradient id="bottle"><stop stop-color="#ffb5c7" stop-opacity=".9"/><stop offset=".7" stop-color="#ed5279" stop-opacity=".78"/><stop offset="1" stop-color="#9c244d" stop-opacity=".9"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1024" height="1536" fill="url(#bg)"/>
+<circle cx="900" cy="400" r="250" fill="#fff" opacity=".45"/><circle cx="100" cy="900" r="300" fill="#fff" opacity=".28"/>
+<g opacity=".25" fill="#6d9b56"><path d="M0 950 Q180 720 270 970 Q130 900 0 1060Z"/><path d="M800 950 Q900 720 1024 850 L1024 1080Z"/></g>
+<g transform="translate(690 790)">
+ <ellipse cx="130" cy="600" rx="230" ry="35" fill="#7c3c4b" opacity=".22" filter="url(#shadow)"/>
+ <rect x="35" y="-5" width="190" height="95" rx="22" fill="#fff" stroke="#d4b5ad" stroke-width="8"/>
+ <rect x="70" y="-75" width="120" height="85" rx="16" fill="#e8e1df" stroke="#b99b9b" stroke-width="7"/>
+ <rect x="0" y="75" width="260" height="520" rx="70" fill="url(#bottle)" stroke="#fff" stroke-width="12"/>
+ <rect x="20" y="300" width="220" height="185" rx="12" fill="#fff8ef" stroke="#d8ad68" stroke-width="5"/>
+ <text x="130" y="370" font-family="Georgia" font-size="28" text-anchor="middle" fill="#18345b">Sabun Cair</text><text x="130" y="415" font-family="Georgia" font-style="italic" font-size="29" text-anchor="middle" fill="#a82c5c">Aroma Mawar</text>
+</g>
+<g fill="#d52f64"><path d="M170 930 C70 840 130 730 235 770 C310 680 410 770 355 865 C440 950 330 1030 245 965 C165 1050 85 1000 170 930Z"/><path d="M770 670 C700 600 745 520 820 545 C890 475 960 550 920 620 C980 690 900 755 830 700 C770 770 710 730 770 670Z"/></g>
+<g fill="none" stroke="#4d8757" stroke-width="12"><path d="M230 960 Q120 1100 55 1140"/><path d="M835 700 Q940 780 990 850"/></g>
+<g font-family="Arial,sans-serif">
+ <text x="72" y="85" font-size="35" font-weight="bold" letter-spacing="2" fill="#174b91">IdeBisnisPro</text>
+ <text x="74" y="120" font-size="16" font-weight="bold" letter-spacing="3" fill="#174b91">ECOSYSTEM &amp; EDUKASI</text>
+ <path d="M65 145 H960" stroke="#d9a33e" stroke-width="3"/>
+ <rect x="660" y="42" width="300" height="58" rx="28" fill="url(#gold)"/><text x="810" y="80" text-anchor="middle" font-size="25" font-style="italic" font-weight="bold" fill="#17365e">Panduan Praktis</text>
+ <text x="70" y="270" font-size="72" font-weight="bold" fill="#17365e">SABUN CAIR</text>
+ <rect x="62" y="295" width="900" height="125" rx="58" fill="url(#pink)" stroke="url(#gold)" stroke-width="7"/>
+ <text x="512" y="382" text-anchor="middle" font-size="83" font-weight="bold" fill="#fff">AROMA MAWAR</text>
+ <text x="512" y="490" text-anchor="middle" font-size="31" fill="#17365e">Panduan Praktis Memproduksi Sabun Cair</text>
+ <text x="512" y="535" text-anchor="middle" font-size="31" fill="#17365e">Aroma Alami Skala Industri Rumah Tangga</text>
+ <g font-size="25" font-weight="bold" fill="#17365e">
+  <rect x="65" y="650" width="300" height="70" rx="35" fill="#fff" stroke="#e8c7b9" stroke-width="3"/><text x="105" y="695">Formula Lengkap</text>
+  <rect x="65" y="740" width="300" height="70" rx="35" fill="#fff" stroke="#e8c7b9" stroke-width="3"/><text x="105" y="785">Langkah Produksi</text>
+  <rect x="65" y="830" width="300" height="70" rx="35" fill="#fff" stroke="#e8c7b9" stroke-width="3"/><text x="105" y="875">Analisis Bisnis</text>
+  <rect x="65" y="920" width="300" height="70" rx="35" fill="#fff" stroke="#e8c7b9" stroke-width="3"/><text x="105" y="965">Aman &amp; Berkualitas</text>
+ </g>
+</g>
+<path d="M0 1390 Q300 1340 520 1400 T1024 1385 V1536 H0Z" fill="url(#navy)"/><path d="M0 1388 Q300 1338 520 1398 T1024 1383" fill="none" stroke="url(#gold)" stroke-width="12"/>
+<text x="55" y="1470" font-family="Arial" font-size="27" font-weight="bold" fill="#fff">Tim Editorial IdeBisnisPro</text><text x="968" y="1470" text-anchor="end" font-family="Arial" font-size="22" font-weight="bold" fill="#ffe49a">Solusi Bisnis, Menuju Sukses</text>
+</svg>
