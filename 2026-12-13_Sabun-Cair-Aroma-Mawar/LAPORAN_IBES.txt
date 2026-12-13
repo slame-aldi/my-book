@@ -1,34 +1,30 @@
-LAPORAN REVISI STRUKTUR — SABUN CAIR AROMA MAWAR
-Tanggal revisi: 2026-12-13
+LAPORAN PRODUKSI IBES — SABUN CAIR AROMA MAWAR
+Tanggal: 2026-12-13
 Repositori: slame-aldi/my-book
 Folder: 2026-12-13_Sabun-Cair-Aroma-Mawar/
+Penulis: Aldian Syahputra (nama pena, berdasarkan berkas biografi pada repositori)
 
-PERUBAHAN YANG DILAKUKAN
-1. Menghapus halaman INFORMASI PENERBITAN yang sebelumnya menjadi halaman tambahan setelah sampul.
-2. Memindahkan judul, subjudul, dan identitas penerbit ke halaman Hak Cipta, Disclaimer & Keselamatan.
-3. Mempertahankan isi materi halaman berikutnya dan ID navigasi p2 sampai p25.
-4. Menyamakan perubahan pada EBOOK.html dan EBOOK_PRINT.html.
-5. Menambahkan aturan prioritas mutlak pelestarian kerangka pengguna ke MASTER PROMPT PRODUKSI.md.
+AUDIT KERANGKA
+- Halaman 1–25 dipertahankan pada urutan dan penempatan sesuai kerangka sumber pengguna.
+- Halaman 26 ditambahkan khusus Daftar Sumber Pustaka.
+- Halaman 27 ditambahkan khusus Biografi Penulis, menggunakan berkas biografi aldian syahputra.md.
+- Tidak membuat bab atau rincian kerangka baru; pengembangan hanya mengisi butir yang sudah ditetapkan.
+- Daftar isi mengacu pada 27 halaman.
 
-KERANGKA WAJIB YANG DIVERIFIKASI
-1 Sampul.
-2 Hak cipta, disclaimer, keselamatan, dan patch test.
-3 Kata pengantar dan daftar isi.
-4–6 Bab 1: peluang/pasar, dasar sabun cair termasuk syndet dan saponifikasi/Castile, GMP.
-7–11 Bab 2: peralatan, surfaktan/KOH/minyak, pelembap/pengental/pengawet, aroma mawar, supplier/COA.
-12–17 Bab 3: formula 1 syndet, proses formula 1, formula 2 KOH, proses masak/pengenceran, pengujian mutu, troubleshooting.
-18–20 Bab 4: kemasan, label, NIB/BPOM.
-21–24 Bab 5: HPP, harga/margin, branding/foto, kanal penjualan.
-25 Checklist produksi harian dan template batch record.
+KONTEN DAN KENDALI MUTU
+- Memuat tabel alat dan estimasi biaya, tabel bahan, formula syndet dengan total 100% dan konversi batch 1 kg/5 kg, langkah pembuatan, formula saponifikasi berbasis kalkulasi SAP, proses KOH, uji pH/viskositas/stabilitas, troubleshooting, kemasan, contoh label, regulasi, simulasi HPP, struktur harga, branding, kanal penjualan, checklist 7 langkah, dan batch record.
+- Formula syndet dinyatakan sebagai prototipe pengembangan; parameter bahan dan pengawet harus diverifikasi dari dokumen supplier serta diuji.
+- Jumlah KOH final tidak ditebak karena wajib dihitung dari SAP lot, assay/purity KOH, dan superfat. Ini adalah pengamanan teknis, bukan penghilangan topik formula.
+- Halaman keselamatan menegaskan risiko KOH dan batas patch test.
+- Referensi regulasi diperbarui berdasarkan PerBPOM 25/2025, PerBPOM 8/2026, PerBPOM 20/2026, dan KBLI 2025 kode 20232.
 
-HASIL PEMERIKSAAN STRUKTUR HTML
-- EBOOK.html: 25 elemen section.page setelah revisi (termasuk cover).
-- EBOOK_PRINT.html: 25 elemen section.page setelah revisi (termasuk cover).
-- Isi bab 4–25 dipertahankan; tidak ada materi isi yang dihapus dalam perubahan ini.
-- Identitas halaman penerbitan digabung ke halaman 2.
-- Sinkronisasi visual, kepadatan full-page, pemenggalan cetak, dan tata letak worksheet: BELUM TERVERIFIKASI melalui render browser/PDF.
-- Validasi formula dan keamanan produk di laboratorium: BELUM TERVERIFIKASI.
-- Status kelayakan jual: PERLU REVISI / belum dinyatakan premium.
+FILE
+- EBOOK.html: versi digital, tanpa tombol cetak.
+- EBOOK_PRINT.html: versi cetak dengan tombol window.print().
+- COVER.svg: sampul vektor editorial premium dengan tipografi terkendali.
+- METADATA.txt: metadata produk.
 
-CATATAN
-Pemeriksaan ini adalah audit struktur HTML, bukan bukti bahwa setiap halaman sudah memenuhi pemanfaatan 95–100% area konten atau bahwa hasil cetaknya tepat 25 lembar. Jangan menyatakan lulus visual sebelum pengujian render nyata.
+STATUS QA
+- Struktur HTML dirancang berisi 27 section halaman dengan ID p1–p27; nomor footer 1/27–27/27.
+- Belum dilakukan render browser/PDF pada perangkat pengguna; pemenggalan hasil cetak tetap perlu pemeriksaan lokal.
+- Formula belum tervalidasi laboratorium dan ebook tidak menyatakan formula siap edar.
