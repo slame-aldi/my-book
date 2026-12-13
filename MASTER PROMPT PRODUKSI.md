@@ -209,41 +209,43 @@ Hasil akhir harus menjadi satu ebook utuh.
 
 ---
 
-# BAGIAN 9. OUTPUT HTML
+# BAGIAN 9. OUTPUT HTML — KEBIJAKAN TERBARU
 
-Wajib menghasilkan dua file HTML terpisah:
+Setiap ebook wajib menghasilkan DUA file HTML terpisah. File PDF bukan output wajib dan tidak boleh dipaksakan jika hasil konversinya merusak layout.
 
-### FILE 1: EBOOK.HTML
+### FILE 1: EBOOK.html — EBOOK DIGITAL MURNI
 
-Versi utama untuk pembacaan digital.
+Versi utama untuk pembacaan digital, tanpa kontrol cetak/unduh PDF.
 
-Memiliki:
-- Struktur HTML semantik.
-- Navigasi bab.
-- Daftar isi interaktif.
-- Typography nyaman dibaca.
-- Dukungan text-to-audio.
-- Struktur konten yang mudah dibaca aplikasi HTML reader.
+Wajib memiliki:
+- Struktur HTML semantik dan responsif.
+- Navigasi bab dan daftar isi interaktif.
+- Tipografi nyaman dibaca di desktop dan ponsel.
+- Struktur teks ramah Text-to-Audio/screen reader.
+- Tidak memuat tombol print, download PDF, atau instruksi cetak.
+- Aset gambar menggunakan path relatif yang valid di folder produk.
 
-### FILE 2: EBOOK_PRINT.HTML
+### FILE 2: EBOOK_PRINT.html — EBOOK HTML DENGAN FITUR CETAK BROWSER
 
-Versi khusus untuk pencetakan dan ekspor PDF.
+Versi HTML terpisah dengan isi konsisten terhadap EBOOK.html dan dilengkapi fitur cetak atau simpan sebagai PDF melalui browser.
 
-Memiliki:
-- Ukuran A4.
-- Print CSS.
-- Pengaturan page-break.
-- Footer.
-- Nomor halaman.
-- Watermark.
-- Margin cetak.
-- Perlindungan terhadap tabel dan gambar yang terpotong.
+Wajib memiliki:
+- Tombol "Cetak / Simpan sebagai PDF" yang menjalankan window.print().
+- Petunjuk bahwa pengguna dapat memilih "Save as PDF" pada dialog cetak browser.
+- Print CSS A4, margin aman, page-break, footer/nomor halaman bila didukung secara stabil.
+- Aturan break-inside untuk menjaga tabel, gambar, kartu, dan worksheet tidak terpotong secara buruk.
+- Tampilan layar responsif dan tombol tidak ikut tercetak.
+- Jangan mengklaim PDF telah berhasil dibuat; pengguna sendiri yang memilih tujuan cetak dari browser.
 
-Kedua file harus benar-benar dibuat dan diperiksa.
+### KETENTUAN ASET COVER
 
-Jangan hanya menampilkan kode HTML dalam percakapan.
+- Cover wajib dibuat sebagai file gambar terpisah, utamakan PNG resolusi tinggi atau SVG valid.
+- Cover wajib diunggah dan disimpan di folder produksi ebook yang sama di repositori.
+- Kedua HTML harus menggunakan aset cover dari folder tersebut melalui path relatif.
+- Verifikasi bahwa file cover benar-benar tersedia di repositori dan dapat dibuka.
+- Jangan hanya menyematkan cover sebagai CSS/HTML tanpa file aset terpisah.
 
----
+Kedua HTML dan aset cover harus benar-benar dibuat, disimpan, dan diperiksa.
 
 # BAGIAN 10. REFERENSI DAN SUMBER PUSTAKA
 
@@ -372,7 +374,9 @@ Selain skor, ebook harus melewati seluruh pemeriksaan wajib berikut:
 7. Watermark tersedia di setiap halaman.
 8. Footer IdeBisnisPro tersedia.
 9. HTML dapat dibuka.
-10. Versi cetak tidak mengalami kerusakan layout atau pemotongan konten.
+10. EBOOK_PRINT.html dapat dibuka di browser dan tombol Print menjalankan dialog cetak; aturan cetak A4 diuji sejauh fasilitas tersedia.
+11. COVER image tersedia di folder repositori dan dapat dibuka.
+12. Kedua HTML memuat cover melalui path relatif yang valid.
 
 Setiap poin harus memiliki status LULUS atau GAGAL.
 
@@ -463,14 +467,15 @@ Gunakan checklist berbasis bukti berikut sebelum menyatakan produksi selesai:
 - [ ] Target halaman dan alokasi halaman ditetapkan.
 - [ ] EBOOK.html dibuat dan diuji dibuka.
 - [ ] EBOOK_PRINT.html dibuat dan diuji untuk cetak A4.
-- [ ] PDF benar-benar dihasilkan dari versi cetak terbaru.
-- [ ] Jumlah halaman PDF aktual telah dihitung dan sesuai target.
+- [ ] EBOOK_PRINT.html memiliki tombol Print / Simpan sebagai PDF yang diuji di browser.
+- [ ] PDF tidak diwajibkan; bila dibuat untuk pengujian, hasilnya diperiksa dan tidak diserahkan sebagai produk kecuali layak.
 - [ ] Kepadatan setiap halaman isi telah diperiksa satu per satu; target FULL PAGE 95–100% area konten efektif, dengan pengecualian editorial yang dicatat.
 - [ ] Semua worksheet telah diperiksa secara visual.
 - [ ] Tabel, gambar, footer, watermark, dan nomor halaman tidak rusak/terpotong.
 - [ ] Daftar isi dan nomor halaman sesuai PDF aktual.
 - [ ] Referensi diverifikasi dan tidak fiktif.
-- [ ] Cover terpisah tersedia.
+- [ ] Cover terpisah tersedia dan telah diunggah ke folder repositori.
+- [ ] Kedua HTML memuat cover melalui path relatif yang valid.
 - [ ] Metadata produk tersedia dan jumlah halaman sesuai PDF.
 - [ ] Self Audit selesai dan didokumentasikan.
 - [ ] Independent Final Audit selesai dan didokumentasikan.
@@ -507,7 +512,7 @@ Laporan produksi harus membedakan dengan tegas:
 - Diuji: aspek yang disebutkan benar-benar telah diuji.
 - Lulus: hasil pengujian memenuhi kriteria yang ditentukan.
 
-Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman, pemenuhan standar FULL PAGE 95–100%, kompatibilitas, kerapian worksheet, atau kualitas PDF tanpa bukti pemeriksaan.
+Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman/section HTML, pemenuhan standar FULL PAGE 95–100%, kompatibilitas, kerapian worksheet, kualitas tampilan cetak browser, atau ketersediaan cover tanpa bukti pemeriksaan.
 
 
 # BAGIAN 19. REVISI DAN AUDIT ULANG
@@ -567,31 +572,19 @@ Keputusan PREMIUM hanya boleh diberikan jika:
 
 # BAGIAN 21. PENYERAHAN PRODUK
 
-Hasil produksi wajib diserahkan dalam bentuk:
+Hasil produksi wajib diserahkan dan disimpan dalam folder repositori:
 
-1. EBOOK.html — versi digital responsif dan ramah Text-to-Audio.
-2. EBOOK_PRINT.html — versi khusus layout cetak A4.
-3. EBOOK.pdf — hasil konversi aktual dari EBOOK_PRINT.html.
-4. COVER.png atau format gambar berkualitas tinggi — sampul terpisah untuk marketplace.
-5. METADATA.txt — judul, subjudul, penulis, deskripsi singkat, daftar isi ringkas, kata kunci SEO, dan jumlah halaman aktual.
-6. LAPORAN_IBES.txt — laporan audit dan hasil pengujian.
+1. EBOOK.html — versi digital murni, responsif, dan ramah Text-to-Audio.
+2. EBOOK_PRINT.html — versi HTML dengan tombol Print / Simpan sebagai PDF melalui browser.
+3. COVER.png atau COVER.svg — aset sampul terpisah untuk marketplace; wajib berada di folder repositori.
+4. METADATA.txt — judul, subjudul, penulis, deskripsi singkat, daftar isi ringkas, kata kunci SEO, serta target halaman dan hasil verifikasi struktur HTML.
+5. LAPORAN_IBES.txt — laporan audit dan hasil pengujian.
 
-Sertakan ringkasan produksi:
+PDF bukan file penyerahan wajib. Jika PDF dibuat untuk pengujian internal, nyatakan sebagai artefak uji dan periksa tampilannya. Jangan menyerahkan atau menautkan PDF yang belum diperiksa.
 
-- Judul.
-- Subjudul.
-- Penulis.
-- Jumlah halaman.
-- Jumlah bab.
-- Status audit.
-- Skor akhir.
-- Keputusan kelayakan jual.
+Sertakan ringkasan produksi: judul, subjudul, penulis, target halaman dan cara verifikasi halaman HTML, jumlah bab, daftar file dan status ketersediaannya di repositori, status audit, skor akhir, serta keputusan kelayakan jual.
 
-Semua file harus benar-benar dibuat dan dapat diunduh.
-
-Jangan menyatakan pekerjaan selesai jika file belum tersedia.
-
----
+Semua file wajib benar-benar dibuat, disimpan di folder repositori, dan diverifikasi melalui tautan/path yang tepat. Jangan menyatakan pekerjaan selesai jika file belum tersedia.
 
 # BAGIAN 22. PRINSIP UTAMA IDEBISNISPRO
 
