@@ -1,3 +1,1 @@
-Target: 25 halaman A4 (termasuk cover)
-Aktual: 25 halaman
-Pemeriksaan: metadata PDF dibaca menggunakan parser PDF.
+PDF bukan output wajib menurut standar HTML-first terbaru. Target struktur revisi: 25 section editorial. Jumlah halaman cetak aktual bergantung pada browser dan pengaturan print pengguna; belum diverifikasi melalui render browser.
