@@ -1,31 +1,32 @@
-LAPORAN IBES — PRODUKSI EBOOK
+LAPORAN IBES — REVISI HTML-FIRST
 Judul: SABUN CAIR AROMA MAWAR
-Penulis: Tim Editorial IdeBisnisPro
-Tanggal produksi: 13 Desember 2026
-Target: 25 halaman A4 termasuk cover
-Jumlah halaman PDF aktual: 25
-Jumlah bab: 5 + pembuka/penutup
+Tanggal revisi: 13 Desember 2026
+Folder: 2026-12-13_Sabun-Cair-Aroma-Mawar/
 
-SELF AUDIT:
-- Kerangka mengikuti outline pengguna.
-- Formula syndet disajikan sebagai prototipe berbasis massa; dosis pengawet/pewangi dan kompatibilitas wajib diverifikasi.
-- Formula KOH merupakan estimasi; hitung ulang SAP/kemurnian wajib dan prosedur KOH diberi peringatan keselamatan.
-- Regulasi mengacu pada sumber resmi yang tersedia per 13-12-2026.
-- HPP dan harga jual merupakan simulasi.
+FILE:
+- EBOOK.html: versi digital murni
+- EBOOK_PRINT.html: versi browser dengan window.print()
+- COVER.svg: aset cover terpisah
+- METADATA.txt
+- LAPORAN_IBES.txt
 
-INDEPENDENT FINAL AUDIT:
-- Jumlah halaman: SESUAI TARGET; PDF diperiksa dengan parser PDF.
-- PDF dirender menjadi contact sheet 25 halaman.
-- Pemeriksaan awal menunjukkan beberapa halaman materi masih belum mencapai kepadatan 80%; audit visual detail seluruh halaman dan worksheet belum tuntas.
-- Uji formula laboratorium, challenge test, stabilitas, mikrobiologi, dan evaluasi keamanan belum dilakukan.
-- Kesesuaian legalitas untuk model usaha tertentu perlu dikonfirmasi langsung ke OSS/BPOM.
+PERUBAHAN:
+1. Materi ditulis ulang dan diperluas untuk 25 halaman editorial.
+2. Formula syndet ditandai sebagai prototipe lab, dihitung berbasis bobot.
+3. Formula KOH menggunakan metode hitung SAP/kemurnian; contoh angka hanya ilustrasi dan bukan instruksi penimbangan.
+4. Penjelasan pH membedakan syndet dan sabun sejati; sabun kalium tidak diasamkan untuk mengejar pH kulit.
+5. Regulasi diperbarui berdasarkan PerBPOM 25/2025, PerBPOM 8/2026, PerBPOM 20/2026, dan KBLI 2025.
+6. PDF tidak lagi menjadi output wajib. Cetak/PDF dilakukan oleh pembaca melalui browser.
+7. Cover terpisah disimpan di folder repositori dan digunakan dengan path relatif.
 
-CRITICAL GATE:
-- Struktur dan jumlah halaman: LULUS.
-- Kepadatan halaman minimal 80%: GAGAL pada pemeriksaan awal.
-- Audit visual detail seluruh halaman: BELUM TERVERIFIKASI.
-- Validasi formula dan uji laboratorium: BELUM TERVERIFIKASI.
-- Kepatuhan kosmetik untuk peredaran: BELUM TERVERIFIKASI.
+STATUS AUDIT:
+- Struktur sumber: 25 section editorial: DIBANGUN.
+- HTML digital dan HTML cetak: DIBUAT; perlu uji lintas browser.
+- Cover SVG: DIBUAT dan tersimpan di repositori; perlu verifikasi tampilan marketplace.
+- FULL PAGE visual 95–100% per halaman: BELUM TERVERIFIKASI melalui render semua halaman.
+- Worksheet batch record tersedia; inspeksi render BELUM TERVERIFIKASI.
+- Validasi formula, challenge test, stabilitas, mikrobiologi, evaluasi keamanan: BELUM DILAKUKAN.
+- Kepatuhan legal untuk usaha spesifik: perlu konfirmasi OSS/BPOM.
+- Skor IBES final: BELUM DIBERIKAN karena audit visual dan uji teknis belum selesai.
 
-KEPUTUSAN:
-DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL. Diperlukan pengembangan kepadatan materi, audit visual rinci, serta validasi teknis dan regulasi sebelum finalisasi komersial.
+KEPUTUSAN: DRAFT REVISI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL. Jangan memasarkan formula sebagai tervalidasi atau siap edar.
