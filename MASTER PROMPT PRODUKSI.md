@@ -106,7 +106,7 @@ E. HALAMAN PENUTUP
 
 # BAGIAN 5. STANDAR MATERI DAN KEPADATAN
 
-Setiap halaman isi wajib memiliki kepadatan minimal 80% dari area konten efektif.
+Setiap halaman isi wajib memenuhi standar FULL PAGE: target pemanfaatan 95–100% dari area konten efektif. Halaman harus terasa utuh, kaya informasi, dan selesai secara editorial. Angka ini adalah target pemanfaatan ruang, bukan instruksi memenuhi setiap milimeter dengan teks; margin, jarak antarbagian, ruang napas, dan keterbacaan tetap wajib dijaga.
 
 Ketentuan:
 
@@ -366,7 +366,7 @@ Selain skor, ebook harus melewati seluruh pemeriksaan wajib berikut:
 1. Seluruh bab selesai.
 2. Tidak ada kesalahan materi substansial yang belum diperbaiki.
 3. Tidak ada referensi fiktif.
-4. Kepadatan halaman isi minimal 80%.
+4. Setiap halaman isi memenuhi standar FULL PAGE dengan pemanfaatan 95–100% area konten efektif, kecuali jenis halaman yang secara editorial memang memerlukan komposisi khusus.
 5. Nomor halaman benar.
 6. Daftar isi sesuai.
 7. Watermark tersedia di setiap halaman.
@@ -416,11 +416,13 @@ Jika jumlah halaman aktual tidak sesuai target:
 
 ## 14.4 Kepadatan halaman
 
-1. Setiap halaman materi naratif wajib memiliki kepadatan isi minimal 80% dari area konten efektif.
-2. Nilai 80% dinilai dari pemanfaatan area konten yang benar-benar berisi materi bermakna, bukan dari tinggi halaman yang dipenuhi ruang kosong, dekorasi, atau paragraf pengisi.
-3. Cover, halaman judul, hak cipta, daftar isi, pembatas bab, halaman ilustrasi khusus, dan worksheet kosong terstruktur dapat dikecualikan dari pengukuran kepadatan naratif.
-4. Pengecualian harus dicatat dan tidak boleh dipakai untuk menyamarkan halaman materi yang kosong.
-5. Pertahankan keterbacaan, margin aman, dan ruang napas desain. Kepadatan tidak boleh membuat halaman sesak.
+1. Setiap halaman isi wajib menerapkan standar FULL PAGE dengan target pemanfaatan 95–100% area konten efektif.
+2. Area konten efektif adalah area di dalam margin aman setelah header/footer; pemanfaatan dihitung dari materi bermakna seperti uraian, contoh, tabel, diagram, foto berfungsi, studi kasus, langkah kerja, rangkuman, latihan, dan worksheet. Ruang kosong dekoratif tidak dihitung sebagai isi.
+3. Target FULL PAGE tidak berarti menjejalkan teks atau menghapus ruang napas. Jaga hierarki visual, margin aman, ukuran huruf, leading, jarak paragraf, dan kenyamanan baca.
+4. Halaman khusus seperti cover, halaman judul, hak cipta, daftar isi, pembatas bab, halaman ilustrasi penuh, dan worksheet/formulir kosong boleh memakai komposisi khusus. Pengecualian harus sesuai fungsi halaman dan dicatat.
+5. Jika satu topik tidak cukup untuk mengisi halaman secara bermakna, kembangkan dengan penjelasan tambahan, contoh terapan, studi kasus, tabel perbandingan, simulasi, risiko, checklist, atau latihan yang relevan. Jangan gunakan repetisi atau paragraf pengisi.
+6. Worksheet harus mengisi ruang secara fungsional: instruksi, contoh bila diperlukan, kolom yang proporsional, dan ruang tulis yang cukup; jangan memadatkan formulir hingga sulit digunakan.
+7. Audit kepadatan dilakukan per halaman, bukan berdasarkan rata-rata seluruh buku. Catat halaman yang tidak memenuhi standar dan revisi sebelum finalisasi.
 
 ---
 
@@ -463,7 +465,7 @@ Gunakan checklist berbasis bukti berikut sebelum menyatakan produksi selesai:
 - [ ] EBOOK_PRINT.html dibuat dan diuji untuk cetak A4.
 - [ ] PDF benar-benar dihasilkan dari versi cetak terbaru.
 - [ ] Jumlah halaman PDF aktual telah dihitung dan sesuai target.
-- [ ] Kepadatan setiap halaman materi telah diperiksa; minimal 80%.
+- [ ] Kepadatan setiap halaman isi telah diperiksa satu per satu; target FULL PAGE 95–100% area konten efektif, dengan pengecualian editorial yang dicatat.
 - [ ] Semua worksheet telah diperiksa secara visual.
 - [ ] Tabel, gambar, footer, watermark, dan nomor halaman tidak rusak/terpotong.
 - [ ] Daftar isi dan nomor halaman sesuai PDF aktual.
