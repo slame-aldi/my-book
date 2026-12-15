@@ -15,7 +15,7 @@ SELF AUDIT:
 - Kedalaman dan kepadatan tiap halaman: BELUM TERVERIFIKASI secara visual.
 - Akurasi formula/stabilitas: BELUM TERVERIFIKASI; formula hanya formula awal, wajib diuji.
 - Referensi regulasi resmi ditautkan: LULUS untuk keberadaan tautan; status regulasi terbaru perlu konfirmasi.
-- Cover SVG terpisah: LULUS bila file berhasil tersimpan.
+- Cover SVG terpisah: LULUS (file tersimpan dan dipanggil melalui path relatif).\n- Logo resmi IdeBisnisPro (ikon roket biru): BELUM TERVERIFIKASI/ BELUM DITERAPKAN; cover memakai wordmark dan tagline teks, bukan aset logo resmi.
 - Konsistensi dua HTML: LULUS berdasarkan sumber isi yang sama.
 INDEPENDENT FINAL AUDIT: BELUM TERVERIFIKASI. Belum ada render seluruh halaman/tes browser/print preview dalam sesi ini.
 IBES SCORE: BELUM DIBERIKAN. Tidak sah menetapkan skor >=90 sebelum pemeriksaan visual, uji cetak, validasi formula, dan verifikasi legalitas.
@@ -34,6 +34,6 @@ CRITICAL GATES:
 12 cover dipanggil relatif: kedua HTML memuat COVER.svg melalui src relatif. LULUS berdasarkan inspeksi sumber HTML; tampilan browser belum diuji.
 TEMUAN PENTING:
 - Formula memerlukan validasi laboratorium, stabilitas, mikrobiologi dan kompatibilitas sebelum dijual.
-- Kedua HTML memuat COVER.svg melalui path relatif. Aset terpisah tersedia; render visual belum diuji.
+- Kedua HTML memuat COVER.svg melalui path relatif. Aset terpisah tersedia; render visual belum diuji.\n- Ikon roket resmi IdeBisnisPro belum terpasang; identitas cover belum sepenuhnya mengikuti aset merek resmi.
 - Jumlah halaman PDF tidak dinyatakan karena PDF bukan output wajib dan print preview belum diuji.
 KEPUTUSAN: DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL sampai semua audit dan pengujian selesai.
