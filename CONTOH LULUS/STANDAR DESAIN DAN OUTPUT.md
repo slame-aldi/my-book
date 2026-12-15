@@ -101,3 +101,34 @@ YYYY-MM-DD_Judul-Ebook/
 - Hal yang tidak dapat diuji diberi status BELUM TERVERIFIKASI.
 
 **Catatan:** Ini baseline dari satu contoh. Revisi standar hanya dilakukan berdasarkan contoh tambahan atau instruksi eksplisit pengguna.
+
+
+## 10. Standar produksi gambar ebook (aturan terbaru)
+
+### 10.1 Jenis aset dan rasio
+| Jenis aset | Gaya | Rasio aspek |
+|---|---|---:|
+| Cover halaman buku | 2D berwarna | 3:4 |
+| Mockup sampul buku | 3D mockup | 4:3 |
+| Gambar artikel di dalam ebook | Ilustrasi 3D | 4:3 |
+
+Rasio di atas adalah lebar:tinggi. Jangan menukar rasio antarjenis gambar.
+
+### 10.2 Format file wajib
+- Semua gambar final wajib WEBP: cover, mockup buku, gambar artikel, dan ilustrasi tambahan.
+- PNG, JPG/JPEG, dan SVG tidak digunakan sebagai format file gambar final.
+- Jika gambar dibuat dalam format lain, konversikan ke WEBP sebelum dimasukkan ke repositori.
+- Verifikasi format file sebenarnya; jangan sekadar mengganti ekstensi nama file.
+- Pastikan ukuran file efisien dan kualitas visual tetap baik.
+
+### 10.3 Gambar artikel
+- Tambahkan gambar baru pada artikel/bab bila gambar membantu pembaca memahami konsep, proses, objek, contoh, atau studi kasus.
+- Gambar artikel memakai gaya 3D dengan rasio 4:3 dan format WEBP.
+- Letakkan dekat dengan materi yang dijelaskan, bukan dikumpulkan tanpa konteks.
+- Setiap gambar harus relevan dan memiliki fungsi edukatif.
+- Beri alt text yang menjelaskan isi visual.
+- Jangan menggantikan uraian penting dengan gambar saja.
+- Catat file dan lokasi penempatan gambar di daftar aset/README proyek.
+
+### 10.4 Pemeriksaan aset visual
+Periksa kesesuaian jenis, gaya, rasio, format WEBP, komposisi, keterbacaan teks, relevansi, kualitas, ukuran file, alt text, dan path pada EBOOK.html. Tandai BELUM TERVERIFIKASI jika belum benar-benar diperiksa.
