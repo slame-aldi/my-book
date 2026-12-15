@@ -31,9 +31,9 @@ CRITICAL GATES:
 9 HTML digital dapat dibuka: BELUM TERVERIFIKASI
 10 tombol print A4: BELUM TERVERIFIKASI
 11 cover tersedia: LULUS bila tersimpan
-12 cover dipanggil relatif: cover SVG disimpan terpisah; HTML cover inline pada halaman cover, belum memakai aset cover sebagai img. GAGAL terhadap gate pemanggilan aset cover relatif.
+12 cover dipanggil relatif: kedua HTML memuat COVER.svg melalui src relatif. LULUS berdasarkan inspeksi sumber HTML; tampilan browser belum diuji.
 TEMUAN PENTING:
 - Formula memerlukan validasi laboratorium, stabilitas, mikrobiologi dan kompatibilitas sebelum dijual.
-- HTML memakai ilustrasi cover vektor inline; COVER.svg tersedia terpisah untuk listing, tetapi belum dipanggil oleh HTML melalui path relatif.
+- Kedua HTML memuat COVER.svg melalui path relatif. Aset terpisah tersedia; render visual belum diuji.
 - Jumlah halaman PDF tidak dinyatakan karena PDF bukan output wajib dan print preview belum diuji.
 KEPUTUSAN: DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL sampai semua audit dan pengujian selesai.
