@@ -300,7 +300,7 @@ PREMIUM – LAYAK JUAL.
 6. Desain dan layout profesional: 10 poin.
 7. Kepadatan dan konsistensi halaman: 10 poin.
 8. Identitas merek IdeBisnisPro: 5 poin.
-9. Kualitas teknis HTML dan PDF: 5 poin.
+9. Kualitas teknis HTML dan fitur cetak/output PDF jika diminta: 5 poin.
 10. Kelengkapan produk komersial: 5 poin.
 
 TOTAL: 100 POIN.
@@ -435,9 +435,9 @@ Jika jumlah halaman aktual tidak sesuai target:
 
 ## 14.4 Kepadatan halaman
 
-1. Setiap halaman isi wajib menerapkan standar FULL PAGE dengan target pemanfaatan 95–100% area konten efektif.
-2. Area konten efektif adalah area di dalam margin aman setelah header/footer; pemanfaatan dihitung dari materi bermakna seperti uraian, contoh, tabel, diagram, foto berfungsi, studi kasus, langkah kerja, rangkuman, latihan, dan worksheet. Ruang kosong dekoratif tidak dihitung sebagai isi.
-3. Target FULL PAGE tidak berarti menjejalkan teks atau menghapus ruang napas. Jaga hierarki visual, margin aman, ukuran huruf, leading, jarak paragraf, dan kenyamanan baca.
+1. Setiap halaman isi harus terasa utuh, bernilai, dan terisi secara editorial; jangan membiarkan halaman kosong atau setengah kosong tanpa alasan desain yang jelas.
+2. Nilai kepadatan secara kualitatif berdasarkan materi bermakna seperti uraian, contoh, tabel, diagram, foto fungsional, studi kasus, langkah kerja, rangkuman, latihan, dan worksheet. Jangan mengklaim persentase pemanfaatan area kecuali benar-benar diukur dengan metode yang dijelaskan.
+3. Jangan menjejalkan teks atau menghapus ruang napas demi memenuhi angka persentase. Jaga hierarki visual, margin aman, ukuran huruf, leading, jarak paragraf, dan kenyamanan baca.
 4. Halaman khusus seperti cover, halaman judul, hak cipta, daftar isi, pembatas bab, halaman ilustrasi penuh, dan worksheet/formulir kosong boleh memakai komposisi khusus. Pengecualian harus sesuai fungsi halaman dan dicatat.
 5. Jika satu topik tidak cukup untuk mengisi halaman secara bermakna, kembangkan dengan penjelasan tambahan, contoh terapan, studi kasus, tabel perbandingan, simulasi, risiko, checklist, atau latihan yang relevan. Jangan gunakan repetisi atau paragraf pengisi.
 6. Worksheet harus mengisi ruang secara fungsional: instruksi, contoh bila diperlukan, kolom yang proporsional, dan ruang tulis yang cukup; jangan memadatkan formulir hingga sulit digunakan.
@@ -484,7 +484,7 @@ Gunakan checklist berbasis bukti berikut sebelum menyatakan produksi selesai:
 - [ ] EBOOK_PRINT.html dibuat dan diuji untuk cetak A4.
 - [ ] EBOOK_PRINT.html memiliki tombol Print / Simpan sebagai PDF yang diuji di browser.
 - [ ] PDF tidak diwajibkan; bila dibuat untuk pengujian, hasilnya diperiksa dan tidak diserahkan sebagai produk kecuali layak.
-- [ ] Kepadatan setiap halaman isi telah diperiksa satu per satu; target FULL PAGE 95–100% area konten efektif, dengan pengecualian editorial yang dicatat.
+- [ ] Setiap halaman isi telah diperiksa satu per satu untuk kelengkapan, nilai editorial, keterbacaan, dan ruang kosong yang tidak disengaja; pengecualian desain dicatat.
 - [ ] Semua worksheet telah diperiksa secara visual.
 - [ ] Tabel, gambar, footer, watermark, dan nomor halaman tidak rusak/terpotong.
 - [ ] Daftar isi dan nomor halaman sesuai PDF aktual.
@@ -595,7 +595,7 @@ Hasil produksi wajib diserahkan dan disimpan dalam folder repositori:
 4. METADATA.txt — judul, subjudul, penulis, deskripsi singkat, daftar isi ringkas, kata kunci SEO, serta target halaman dan hasil verifikasi struktur HTML.
 5. LAPORAN_IBES.txt — laporan audit dan hasil pengujian.
 
-PDF bukan file penyerahan wajib. Jika PDF dibuat untuk pengujian internal, nyatakan sebagai artefak uji dan periksa tampilannya. Jangan menyerahkan atau menautkan PDF yang belum diperiksa.
+PDF bukan file penyerahan wajib. Jika pengguna meminta PDF atau PDF dibuat untuk pengujian internal, nyatakan tujuan/statusnya dan periksa jumlah halaman serta tampilannya. Jangan menyerahkan atau menautkan PDF yang belum diperiksa.
 
 Sertakan ringkasan produksi: judul, subjudul, penulis, target halaman dan cara verifikasi halaman HTML, jumlah bab, daftar file dan status ketersediaannya di repositori, status audit, skor akhir, serta keputusan kelayakan jual.
 
@@ -737,3 +737,39 @@ Jangan membuat file kosong sebagai bukti pekerjaan selesai. Jangan membuat PDF k
 4. Setiap revisi master prompt harus menyebutkan bagian yang ditambah/diubah dan alasan perubahan.
 5. Setelah diperbarui, baca ulang file hasil simpan dari GitHub untuk memastikan perubahan benar-benar tersimpan.
 6. Laporkan commit dan tautan file yang berhasil diverifikasi.
+
+---
+# BAGIAN 26. STANDAR DESAIN & OUTPUT BERDASARKAN CONTOH YANG DISETUJUI
+
+Bagian ini menggunakan contoh pada folder CONTOH LULUS sebagai bukti acuan. Rincian observasi dicatat dalam CONTOH LULUS/STANDAR DESAIN DAN OUTPUT.md dan CONTOH LULUS/REFERENSI EBOOK LULUS.md.
+
+## 26.1 Prinsip
+1. Contoh adalah acuan mutu dan pola penyajian, bukan template yang disalin mentah.
+2. Pertahankan identitas IdeBisnisPro dan keterbacaan editorial.
+3. Warna aksen, ilustrasi, dan visual produk boleh menyesuaikan topik; jangan memaksakan warna mawar pada topik lain.
+4. Pisahkan cover halaman buku dari gambar promosi/etalase marketplace.
+5. Jangan mengklaim aspek yang tidak tampak atau tidak tersedia pada contoh sebagai standar yang sudah terbukti.
+
+## 26.2 Halaman isi
+1. Gunakan halaman editorial dengan batas yang jelas dan konsisten.
+2. Terapkan hierarki judul, paragraf yang nyaman dibaca, subjudul, daftar, tabel, dan kotak catatan seperlunya.
+3. Contoh menggunakan kombinasi serif untuk teks isi dan sans-serif untuk judul/elemen navigasi; gunakan kombinasi setara keterbacaannya.
+4. Jaga kontras, margin, jarak, dan konsistensi footer.
+5. Worksheet harus memiliki instruksi, label, dan ruang jawaban memadai.
+
+## 26.3 Cover
+1. Siapkan cover halaman buku dan aset promosi/etalase terpisah jika keduanya diminta.
+2. Cover halaman buku mengutamakan judul, subjudul, identitas penulis/penerbit, dan visual utama relevan.
+3. Sampul etalase boleh lebih promosi, menonjolkan manfaat/fitur dan mockup produk.
+4. Pertahankan logo dan tagline resmi.
+5. Periksa teks cover pada ukuran tampilan sebenarnya; pastikan tidak terpotong atau bertumpuk.
+
+## 26.4 Batas bukti output
+1. Kebijakan output tetap mengikuti Bagian 9 dan 21: EBOOK.html dan EBOOK_PRINT.html wajib, kecuali pengguna mengubah ketentuan.
+2. Contoh yang tersedia hanya memuat EbookHTML.html; tidak ditemukan file HTML cetak terpisah. Contoh ini tidak membuktikan tampilan atau fitur EBOOK_PRINT.html.
+3. Contoh memuat CoverHalaman.webp dan SampulProduk.webp sebagai dua aset dengan fungsi berbeda.
+4. Metadata dan laporan harus konsisten dengan file yang benar-benar ada.
+5. Jika PDF diminta, uji PDF sesuai kemampuan alat. Jika tidak dapat diuji, tandai BELUM TERVERIFIKASI.
+
+## 26.5 Konflik
+Jika standar contoh bertentangan dengan instruksi khusus pengguna, ikuti instruksi khusus pengguna. Jika contoh dan master prompt berbeda pada kebijakan output, ikuti kebijakan master prompt dan laporkan bahwa aspek tersebut tidak dibuktikan oleh contoh.
