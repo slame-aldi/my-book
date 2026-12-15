@@ -679,35 +679,31 @@ Instruksi terbaru pengguna untuk proyek saat ini mengesampingkan ketentuan umum 
 
 # BAGIAN 26. STANDAR DESAIN & OUTPUT BERDASARKAN CONTOH YANG DISETUJUI
 
-Bagian ini menggunakan contoh pada folder CONTOH LULUS sebagai bukti acuan. Rincian observasi dicatat dalam CONTOH LULUS/STANDAR DESAIN DAN OUTPUT.md dan CONTOH LULUS/REFERENSI EBOOK LULUS.md.
+Bagian ini menggunakan contoh pada folder CONTOH LULUS sebagai bukti acuan.
 
 ## 26.1 Prinsip
 1. Contoh adalah acuan mutu dan pola penyajian, bukan template yang disalin mentah.
 2. Pertahankan identitas IdeBisnisPro dan keterbacaan editorial.
-3. Warna aksen, ilustrasi, dan visual produk boleh menyesuaikan topik; jangan memaksakan warna mawar pada topik lain.
+3. Warna aksen, ilustrasi, dan visual produk boleh menyesuaikan topik.
 4. Pisahkan cover halaman buku dari gambar promosi/etalase marketplace.
 5. Jangan mengklaim aspek yang tidak tampak atau tidak tersedia pada contoh sebagai standar yang sudah terbukti.
 
 ## 26.2 Halaman isi
-1. Gunakan halaman editorial dengan batas yang jelas dan konsisten.
-2. Terapkan hierarki judul, paragraf yang nyaman dibaca, subjudul, daftar, tabel, dan kotak catatan seperlunya.
-3. Contoh menggunakan kombinasi serif untuk teks isi dan sans-serif untuk judul/elemen navigasi; gunakan kombinasi setara keterbacaannya.
-4. Jaga kontras, margin, jarak, dan konsistensi footer.
-5. Worksheet harus memiliki instruksi, label, dan ruang jawaban memadai.
+Gunakan halaman editorial dengan batas jelas, hierarki judul, paragraf nyaman dibaca, tabel, kotak catatan, navigasi internal, dan footer konsisten. Worksheet harus memiliki instruksi, label, serta ruang jawaban memadai.
 
-## 26.3 Cover
-1. Siapkan cover halaman buku dan aset promosi/etalase terpisah jika keduanya diminta.
-2. Cover halaman buku mengutamakan judul, subjudul, identitas penulis/penerbit, dan visual utama relevan.
-3. Sampul etalase boleh lebih promosi, menonjolkan manfaat/fitur dan mockup produk.
-4. Pertahankan logo dan tagline resmi.
-5. Periksa teks cover pada ukuran tampilan sebenarnya; pastikan tidak terpotong atau bertumpuk.
+## 26.3 Aset cover — format wajib
+1. Cover halaman buku wajib disimpan sebagai `COVER.webp`.
+2. Sampul produk/etalase wajib disimpan sebagai `SAMPUL_PRODUK.webp` jika diminta atau dibuat.
+3. Kedua aset merupakan file terpisah dengan fungsi berbeda.
+4. PNG dan SVG tidak digunakan sebagai format output cover/sampul.
+5. Periksa teks cover pada ukuran tampilan sebenarnya agar tidak terpotong atau bertumpuk.
 
-## 26.4 Batas bukti output
-1. Kebijakan output tetap mengikuti Bagian 9 dan 21: EBOOK.html dan EBOOK_PRINT.html wajib, kecuali pengguna mengubah ketentuan.
-2. Contoh yang tersedia hanya memuat EbookHTML.html; tidak ditemukan file HTML cetak terpisah. Contoh ini tidak membuktikan tampilan atau fitur EBOOK_PRINT.html.
-3. Contoh memuat CoverHalaman.webp dan SampulProduk.webp sebagai dua aset dengan fungsi berbeda.
+## 26.4 Output dan batas bukti
+1. Output standar adalah satu file HTML digital: `EBOOK.html`. Tidak membuat `EBOOK_PRINT.html` atau versi HTML cetak.
+2. Contoh yang tersedia hanya memuat `EbookHTML.html`; tidak ditemukan file HTML cetak terpisah. Contoh ini tidak membuktikan tampilan atau fitur HTML cetak.
+3. Contoh memuat `CoverHalaman.webp` dan `SampulProduk.webp` sebagai dua aset dengan fungsi berbeda.
 4. Metadata dan laporan harus konsisten dengan file yang benar-benar ada.
-5. Jika PDF diminta, uji PDF sesuai kemampuan alat. Jika tidak dapat diuji, tandai BELUM TERVERIFIKASI.
+5. PDF bukan bagian dari output standar. Jika pengguna memintanya secara terpisah, perlakukan sebagai permintaan tambahan.
 
 ## 26.5 Konflik
-Jika standar contoh bertentangan dengan instruksi khusus pengguna, ikuti instruksi khusus pengguna. Jika contoh dan master prompt berbeda pada kebijakan output, ikuti kebijakan master prompt dan laporkan bahwa aspek tersebut tidak dibuktikan oleh contoh.
+Instruksi terbaru pengguna untuk proyek saat ini mengesampingkan ketentuan umum yang bertentangan. Standar ini tidak boleh ditafsirkan sebagai kewajiban membuat versi cetak.
