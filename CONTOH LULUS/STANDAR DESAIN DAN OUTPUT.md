@@ -42,7 +42,7 @@ Gunakan nilai setara yang nyaman dibaca; jangan menyalin angka secara buta.
 - Worksheet diberi judul dan konteks penggunaan.
 - Kolom/label jelas dan ruang pengisian proporsional.
 - Tabel tidak boleh terlalu padat, terpotong, atau bertumpuk.
-- Periksa pada layar dan output cetak.
+- Periksa pada layar desktop dan ponsel.
 - Contoh hanya menunjukkan tabel/formulir sederhana; standar worksheet kompleks atau interaktif belum dapat disimpulkan.
 
 ## 5. Cover halaman buku
@@ -68,19 +68,18 @@ File: SampulProduk.webp.
 ## 7. Output dan batas bukti
 Kebijakan produksi tetap mengikuti Master Prompt:
 1. EBOOK.html — digital murni, semantik, responsif, ramah pembaca layar/Text-to-Audio.
-2. EBOOK_PRINT.html — file terpisah untuk cetak browser, dengan CSS cetak yang diuji.
+2. Tidak membuat EBOOK_PRINT.html; output HTML hanya satu file digital.
 3. COVER.webp — cover halaman buku terpisah; format WEBP wajib.
 4. SAMPUL_PRODUK.webp — aset etalase terpisah jika diminta/dibuat; format WEBP wajib.
 5. METADATA.txt, LAPORAN_IBES.txt, dan README.md.
 
-**Batas bukti:** folder contoh tidak memuat EBOOK_PRINT.html meskipun metadata menyebut format tersebut. Karena itu contoh ini tidak membuktikan tampilan/fitur HTML cetak. Kebijakan dua HTML tetap berasal dari Master Prompt, bukan dari contoh.
+**Batas bukti:** folder contoh tidak memuat EBOOK_PRINT.html meskipun metadata menyebut format tersebut. Karena itu contoh ini tidak membuktikan tampilan/fitur HTML cetak. Kebijakan satu HTML digital ditetapkan oleh Master Prompt yang telah diperbarui; contoh hanya menjadi bukti untuk HTML yang tersedia.
 
 ## 8. Struktur folder produksi
 ```
 YYYY-MM-DD_Judul-Ebook/
 ├── EBOOK.html
-├── EBOOK_PRINT.html
-├── COVER.png atau COVER.svg
+├── COVER.webp
 ├── SAMPUL_PRODUK.webp (jika ada)
 ├── METADATA.txt
 ├── LAPORAN_IBES.txt
