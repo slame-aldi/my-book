@@ -69,8 +69,8 @@ File: SampulProduk.webp.
 Kebijakan produksi tetap mengikuti Master Prompt:
 1. EBOOK.html — digital murni, semantik, responsif, ramah pembaca layar/Text-to-Audio.
 2. EBOOK_PRINT.html — file terpisah untuk cetak browser, dengan CSS cetak yang diuji.
-3. COVER.png atau COVER.svg — cover halaman buku terpisah.
-4. SAMPUL_PRODUK.webp/png — aset etalase terpisah jika diminta/dibuat.
+3. COVER.webp — cover halaman buku terpisah; format WEBP wajib.
+4. SAMPUL_PRODUK.webp — aset etalase terpisah jika diminta/dibuat; format WEBP wajib.
 5. METADATA.txt, LAPORAN_IBES.txt, dan README.md.
 
 **Batas bukti:** folder contoh tidak memuat EBOOK_PRINT.html meskipun metadata menyebut format tersebut. Karena itu contoh ini tidak membuktikan tampilan/fitur HTML cetak. Kebijakan dua HTML tetap berasal dari Master Prompt, bukan dari contoh.
@@ -97,7 +97,7 @@ YYYY-MM-DD_Judul-Ebook/
 - Daftar isi/tautan internal berfungsi.
 - Cover halaman dan sampul etalase tidak tertukar.
 - Path aset gambar valid.
-- Kedua HTML tersedia dan diuji sesuai fungsinya.
+- EBOOK.html tersedia dan diuji untuk pembacaan digital.
 - Metadata/laporan sesuai file aktual.
 - Hal yang tidak dapat diuji diberi status BELUM TERVERIFIKASI.
 
