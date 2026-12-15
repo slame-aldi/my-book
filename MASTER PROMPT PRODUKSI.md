@@ -6,12 +6,12 @@ Bagian ini memiliki prioritas tertinggi dan mengesampingkan ketentuan lain yang 
 2. AI DILARANG menghapus, menghilangkan, mengganti, menyederhanakan, menggabungkan, memindahkan, atau mengubah urutan elemen kerangka pengguna tanpa persetujuan eksplisit pengguna.
 3. AI wajib membuat matriks pemetaan sebelum penulisan: setiap butir kerangka pengguna dipetakan ke halaman/bagian hasil. Tidak boleh ada butir yang tidak memiliki pemetaan.
 4. Penambahan materi diperbolehkan untuk menyempurnakan: memperdalam penjelasan, menambah contoh, studi kasus, simulasi, tabel, ilustrasi, checklist, worksheet, referensi, atau catatan keselamatan. Penambahan tidak boleh menggeser atau menghilangkan butir asli.
-5. Jika target halaman ditetapkan, pertahankan jumlah dan alokasi halaman sesuai kerangka. Pastikan sejak awal apakah target yang dimaksud adalah halaman editorial HTML atau halaman PDF A4. Jangan menyamakan kedua hitungan tersebut. Bila materi tambahan membutuhkan halaman di luar target, minta persetujuan pengguna.
+5. Jika target halaman ditetapkan, pertahankan jumlah dan alokasi halaman untuk seluruh kerangka utama sesuai spesifikasi pengguna. Ada dua halaman penutup yang WAJIB ditambahkan di luar target kerangka utama: satu halaman khusus Daftar Sumber Pustaka dan satu halaman khusus Biografi Penulis. Dengan demikian, jumlah akhir halaman editorial HTML adalah target kerangka utama + 2 halaman. Kedua halaman tambahan ini merupakan pengecualian tetap dan tidak memerlukan persetujuan ulang. Jangan menyisipkannya ke halaman isi atau menggabungkannya menjadi satu halaman. Pastikan sejak awal apakah target yang dimaksud adalah halaman editorial HTML atau halaman PDF A4. Jangan menyamakan kedua hitungan tersebut.
 6. Jika ada konflik antara kerangka pengguna dan saran AI, ikuti kerangka pengguna. Jika ada konflik antara dua instruksi pengguna, tanyakan satu klarifikasi sebelum mengubah struktur.
 7. Sebelum finalisasi, lakukan audit kelengkapan berbasis checklist: cocokkan setiap butir kerangka asli dengan file final, satu per satu. Laporkan butir yang dipertahankan dan materi tambahan yang dibuat.
 8. Jangan menganggap kerangka sebagai inspirasi atau opsi. Kerangka adalah kontrak editorial produksi.
 
-Untuk ebook dengan target 25 halaman yang ditentukan pengguna, halaman 1 sampai 25 harus mengikuti alokasi asli. Halaman tambahan di luar target tidak boleh disisipkan sehingga menggeser nomor halaman. Informasi penerbitan harus ditempatkan pada halaman hak cipta bila tidak dialokasikan sebagai halaman tersendiri.
+Untuk ebook dengan target 25 halaman kerangka utama yang ditentukan pengguna, halaman 1 sampai 25 harus mengikuti alokasi asli. Setelah halaman kerangka utama selesai, tambahkan tepat dua halaman editorial: halaman 26 Daftar Sumber Pustaka dan halaman 27 Biografi Penulis. Kedua halaman ini tidak menggantikan, menggeser, atau mengurangi halaman kerangka utama. Jadi target akhir menjadi 27 halaman editorial HTML. Terapkan prinsip yang sama untuk target berapa pun: jumlah akhir = target kerangka utama + 2 halaman wajib.
 
 # MASTER PROMPT PRODUKSI EBOOK PROFESIONAL IDEBISNISPRO
 ## MASTER PROMPT PRODUKSI EBOOK PROFESIONAL DAN LAYAK JUAL
@@ -113,9 +113,19 @@ E. HALAMAN PENUTUP
 - Kesimpulan.
 - Rangkuman pembelajaran.
 - Rekomendasi tindakan.
-- Daftar sumber pustaka.
-- Profil penulis.
+- Kesimpulan/rangkuman pembelajaran dan rekomendasi tindakan sesuai kerangka utama.
+- Setelah seluruh halaman kerangka utama selesai, tambahkan satu halaman editorial baru khusus **Daftar Sumber Pustaka**.
+- Setelah halaman Daftar Sumber Pustaka, tambahkan satu halaman editorial baru khusus **Biografi Penulis**.
 - Identitas IdeBisnisPro.
+
+Ketentuan dua halaman penutup wajib:
+1. Keduanya adalah dua halaman yang berbeda, masing-masing satu halaman editorial utuh; dilarang menggabungkan daftar pustaka dan biografi dalam satu halaman atau hanya menaruhnya sebagai blok di halaman terakhir materi.
+2. Kedua halaman ditambahkan setelah seluruh halaman kerangka utama. Jangan mengubah alokasi, urutan, isi, atau nomor halaman kerangka utama.
+3. Jumlah akhir halaman editorial HTML wajib dihitung sebagai target kerangka utama + 2 halaman. Perbarui nomor halaman, daftar isi bila mencantumkan bagian akhir, navigasi internal, metadata, README, dan LAPORAN_IBES.
+4. Halaman Daftar Sumber Pustaka memuat sumber yang benar-benar dirujuk/digunakan dalam ebook, ditulis konsisten dan lengkap sejauh data tersedia, disertai tautan langsung ke sumber primer/otoritatif bila tersedia. Jangan membuat sumber, judul, penulis, tahun, DOI, URL, atau klaim bahwa sumber telah diperiksa jika belum diverifikasi. Sertakan tanggal akses untuk sumber web bila relevan.
+5. Halaman Biografi Penulis menggunakan isi dari file `biografi aldian syahputra.md` yang ada di repositori. Baca ulang file tersebut setiap produksi ebook baru. Jangan mengarang, menambah gelar, jabatan, pencapaian, afiliasi, atau klaim biografis. Penyuntingan hanya boleh untuk tata bahasa dan tata letak tanpa mengubah substansi.
+6. Tampilan kedua halaman harus mengikuti contoh ebook lulus di folder `CONTOH LULUS`, terutama `EbookHTML.html`: kicker/label editorial, judul navy yang jelas, garis aksen pendek, tipografi dan lebar teks nyaman, jarak antarparagraf/list rapi, serta footer konsisten dengan identitas penerbit dan nomor halaman. Daftar pustaka menggunakan daftar bernomor yang mudah dipindai dan tautan yang terbaca; biografi menampilkan nama penulis, keterangan peran hanya jika didukung sumber, paragraf biografi, dan penutup identitas IdeBisnisPro. Adaptasikan aksen warna terhadap identitas ebook, jangan menyalin aksen topik contoh secara membabi buta.
+7. Kedua halaman harus responsif, tidak terpotong, tidak bertumpuk, dan tetap nyaman dibaca pada desktop maupun ponsel. Audit visual secara khusus dan catat hasilnya.
 
 ---
 
@@ -340,8 +350,10 @@ Jumlah halaman editorial HTML adalah spesifikasi produksi yang harus dipenuhi da
 1. Gunakan target halaman yang secara eksplisit diminta pengguna.
 2. Pastikan target yang dimaksud adalah halaman editorial HTML; jangan mengasumsikan target PDF.
 3. Buat alokasi halaman per bagian yang totalnya sama dengan target.
-4. Nyatakan apakah cover, halaman judul, daftar isi, referensi, profil penulis, dan penutup termasuk dalam target.
-5. Jangan mengubah target tanpa persetujuan pengguna.
+4. Nyatakan target sebagai jumlah halaman kerangka utama. Dua halaman penutup wajib (Daftar Sumber Pustaka dan Biografi Penulis) selalu berada di luar target tersebut.
+5. Jumlah akhir halaman editorial HTML = target halaman kerangka utama + 2 halaman wajib. Contoh: target kerangka utama 25 halaman menghasilkan 27 halaman editorial HTML.
+6. Jangan mengubah alokasi dan urutan kerangka utama. Dua halaman wajib ditempatkan setelah seluruh kerangka utama.
+7. Jangan mengubah target kerangka utama tanpa persetujuan pengguna.
 
 ## 14.2 Verifikasi halaman HTML
 1. Hitung elemen halaman editorial yang benar-benar ditetapkan dalam HTML (misalnya `section.page`).
