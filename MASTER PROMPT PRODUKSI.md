@@ -383,7 +383,7 @@ Selain skor, ebook harus melewati seluruh pemeriksaan wajib berikut:
 1. Seluruh bab selesai.
 2. Tidak ada kesalahan materi substansial yang belum diperbaiki.
 3. Tidak ada referensi fiktif.
-4. Setiap halaman isi memenuhi standar FULL PAGE dengan pemanfaatan 95–100% area konten efektif, kecuali jenis halaman yang secara editorial memang memerlukan komposisi khusus.
+4. Setiap halaman isi memenuhi standar kelengkapan editorial, keterbacaan, dan pemanfaatan ruang yang wajar; jangan mengklaim persentase area tanpa pengukuran yang dapat dijelaskan.
 5. Nomor halaman benar.
 6. Daftar isi sesuai.
 7. Watermark tersedia di setiap halaman.
@@ -410,18 +410,19 @@ Jumlah halaman adalah spesifikasi produksi yang harus dipenuhi dan dibuktikan, b
 ## 14.1 Penetapan target
 
 1. Gunakan jumlah halaman yang secara eksplisit diminta pengguna.
-2. Jika pengguna menetapkan 30 halaman, target final adalah tepat 30 halaman PDF A4.
+2. Jika pengguna menetapkan 30 halaman, pastikan apakah yang dimaksud 30 halaman editorial HTML atau 30 halaman PDF A4; jangan mengasumsikan PDF bila tidak diminta.
 3. Sebelum menulis, buat alokasi halaman per bagian yang totalnya sama dengan target.
 4. Nyatakan dengan jelas apakah cover, halaman judul, daftar isi, referensi, profil penulis, dan penutup termasuk dalam target. Jika pengguna tidak memberi aturan berbeda, hitung seluruh halaman PDF termasuk cover dan halaman penutup.
 5. Jangan mengubah target halaman tanpa persetujuan pengguna.
 
 ## 14.2 Hitung dari PDF aktual
 
-1. Jumlah halaman final hanya boleh diambil dari PDF yang benar-benar sudah dibuat.
-2. Dilarang memperkirakan jumlah halaman dari jumlah kata, panjang HTML, jumlah section, atau preview browser.
-3. Setelah PDF dibuat, periksa metadata/jumlah halaman aktual menggunakan alat pembaca PDF atau pemeriksa halaman yang tersedia.
-4. Catat jumlah halaman aktual, target, dan selisihnya dalam LAPORAN_IBES.
-5. Jika PDF belum dibuat atau jumlah halamannya belum dapat diperiksa, statusnya BELUM TERVERIFIKASI. Jangan mengklaim target halaman tercapai.
+1. Tentukan jenis target halaman: halaman editorial HTML atau halaman PDF A4.
+2. Untuk target editorial HTML, hitung elemen halaman yang benar-benar ditetapkan dalam HTML (misalnya section.page) dan verifikasi jumlahnya.
+3. Untuk target PDF, hitung hanya dari PDF yang benar-benar dibuat dan diperiksa.
+4. Jangan menyamakan jumlah section HTML dengan jumlah halaman PDF.
+5. Catat target, jenis hitungan, hasil aktual, metode verifikasi, dan selisihnya dalam LAPORAN_IBES.
+6. Jika output atau hitungan belum dapat diperiksa, statusnya BELUM TERVERIFIKASI.
 
 ## 14.3 Jika jumlah halaman kurang atau berlebih
 
@@ -527,7 +528,7 @@ Laporan produksi harus membedakan dengan tegas:
 - Diuji: aspek yang disebutkan benar-benar telah diuji.
 - Lulus: hasil pengujian memenuhi kriteria yang ditentukan.
 
-Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman/section HTML, pemenuhan standar FULL PAGE 95–100%, kompatibilitas, kerapian worksheet, kualitas tampilan cetak browser, atau ketersediaan cover tanpa bukti pemeriksaan.
+Jangan menyamakan status dibuat dengan diuji atau lulus. Jangan mengklaim jumlah halaman/section HTML, kepadatan halaman, kompatibilitas, kerapian worksheet, kualitas tampilan cetak browser, atau ketersediaan cover tanpa bukti pemeriksaan.
 
 
 # BAGIAN 19. REVISI DAN AUDIT ULANG
