@@ -75,3 +75,11 @@
 - Referensi resmi Permenkes 5/2026, OSS KBLI 2025, serta referensi teknis formulasi/kompatibilitas ditautkan di ebook.
 - Gambar belum dibuat sesuai penundaan yang disepakati; tidak ada status Premium/Layak Jual.
 - Browser QA, uji stabilitas, uji mikrobiologi/preservasi, uji kompatibilitas kemasan, dan verifikasi legalitas produk belum dilakukan.
+
+
+## Revisi tata letak setelah pemeriksaan pengguna
+- Footer seluruh halaman isi diperbaiki dengan layout flex kolom dan margin-top:auto agar terdorong ke dasar halaman, termasuk saat konten memanjang.
+- Daftar sumber pustaka ditata ulang dengan kicker editorial, judul, garis aksen, pengantar, daftar referensi yang lebih mudah dibaca, dan tautan yang membungkus dengan aman.
+- Profil penulis ditata ulang sebagai blok profil terpisah dengan hierarki judul dan aksen warna.
+- Jumlah section halaman tetap 30; isi utama tidak diubah. Daftar pustaka dan profil penulis masih berada sebagai dua blok endmatter pada halaman terakhir, bukan dua halaman editorial tambahan.
+- Struktur CSS dan HTML diperiksa ulang dari file yang tersimpan. Pemeriksaan render visual di browser desktop/mobile masih menunggu pemeriksaan pengguna.
