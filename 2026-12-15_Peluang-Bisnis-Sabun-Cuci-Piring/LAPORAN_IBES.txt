@@ -1,0 +1,67 @@
+LAPORAN PRODUKSI & AUDIT IBES
+Proyek: 2026-12-15_Peluang-Bisnis-Sabun-Cuci-Piring/
+Judul: Peluang Bisnis Home Care — Sabun Cuci Piring Cair
+Penulis: Aldian Syahputra
+Penerbit: IdeBisnisPro
+Tanggal pencatatan: 15 Desember 2026
+
+1. STATUS PRODUKSI
+- Kerangka: 30/30 halaman dipetakan dan dipertahankan.
+- EBOOK.html: DIBUAT di repositori; draft editorial 30 section.
+- METADATA.txt: DIBUAT.
+- COVER.webp: BELUM DIBUAT (pembuatan gambar ditunda sesuai kesepakatan).
+- SAMPUL_PRODUK.webp: BELUM DIBUAT.
+- Gambar artikel WEBP: BELUM DIBUAT.
+- Browser QA desktop/mobile: BELUM DILAKUKAN.
+- Uji navigasi browser dan pemeriksaan visual halaman: BELUM TERVERIFIKASI.
+- Self Audit: pemeriksaan awal struktur dan konsistensi naskah; belum merupakan audit final.
+- Independent Final Audit: BELUM DILAKUKAN.
+
+2. PEMERIKSAAN ISI AWAL
+- 30 section halaman editorial tercantum.
+- Alokasi halaman mengikuti outline pengguna.
+- Formula menyatakan kadar bahan, basis persen berat, asumsi densitas 1,03 kg/L untuk konversi batch, dan air sebagai sisa hingga 100%.
+- Formula menyebut kadar aktif bahan asumsi: SLES 70%, CAPB 30%, APG 50%.
+- BKC tidak dimasukkan ke formula anionik; inkompatibilitas dijelaskan.
+- LABSA dibedakan dari LAS; netralisasi tidak diberi takaran tebakan.
+- Dosis pengawet 0,80% pada tabel dinyatakan sebagai asumsi simulasi yang wajib diverifikasi dari spesifikasi pemasok, batas penggunaan, kompatibilitas, dan uji efektivitas.
+- pH 6–7 tidak dinyatakan sebagai bukti tunggal keamanan.
+- Harga bahan, HPP, dan harga jual dinyatakan simulasi; perlu diganti invoice dan biaya aktual.
+- HPP awal diperbaiki setelah audit hitung ulang. Perkiraan HPP 1 L: ekonomis Rp9.420; standar Rp11.125; premium Rp14.204 dengan asumsi yang ditulis pada halaman 27.
+
+3. CATATAN REGULASI
+- Referensi resmi Permenkes 5 Tahun 2026 tentang Perbekalan Kesehatan ditautkan; status berlaku berdasarkan JDIH Kemenkes.
+- OSS KBLI 2025 kode 20231 ditautkan; uraian mencakup pembuatan sabun pencuci piring dan produk pembersih.
+- Jalur izin edar PKRT dan kewajiban sarana/dokumen harus dikonfirmasi pada OSS/Regalkes/Kemenkes sesuai profil usaha. NIB tidak diposisikan sebagai pengganti izin edar.
+
+4. TEMUAN YANG MASIH TERBUKA
+- Formula belum divalidasi melalui laboratorium; jangan dianggap siap produksi/edar.
+- Pengawet dan konsentrasi akhirnya belum dapat dikunci sebelum jenis/grade pemasok, pH, kompatibilitas, dan hasil challenge test diketahui.
+- Stabilitas, kompatibilitas kemasan, mikrobiologi, dan kinerja belum diuji.
+- Perlu verifikasi ulang angka HPP memakai penawaran harga nyata.
+- Gambar cover, mockup, dan ilustrasi artikel belum dibuat.
+- Desain akhir perlu browser QA setelah gambar masuk.
+- Tidak ada predikat PREMIUM – LAYAK JUAL yang diberikan pada tahap ini.
+
+5. STATUS CRITICAL GATE
+1. Seluruh bab selesai secara draft: BELUM TERVERIFIKASI (naskah 30 halaman ada; pendalaman editorial dan final edit masih diperlukan).
+2. Kesalahan materi substansial: BELUM TERVERIFIKASI (formula perlu review ahli/lab).
+3. Referensi fiktif: LULUS pada pemeriksaan awal sumber yang dicantumkan.
+4. Kelengkapan editorial dan keterbacaan tiap halaman: BELUM TERVERIFIKASI.
+5. Nomor halaman dan daftar isi: LULUS secara struktur HTML 30 halaman; perlu cek browser.
+6. Footer dan watermark konsisten: LULUS secara kode HTML; visual browser belum dicek.
+7. HTML dan navigasi internal: BELUM TERVERIFIKASI di browser.
+8. COVER.webp: GAGAL/BELUM ADA.
+9. SAMPUL_PRODUK.webp: BELUM ADA.
+10. Path aset WEBP: BELUM TERVERIFIKASI (belum ada aset).
+11. Jenis, rasio, dan format seluruh gambar: BELUM TERVERIFIKASI.
+
+6. SKOR
+Skor IBES final tidak diberikan karena beberapa critical gate belum terpenuhi. Penilaian skor saat ini akan menyesatkan. Status proyek: DRAFT PRODUKSI — BELUM LAYAK DINYATAKAN SIAP JUAL.
+
+7. LANGKAH LANJUT
+- Lengkapi penyuntingan substansi dan validasi formula.
+- Buat COVER.webp 3:4, SAMPUL_PRODUK.webp 4:3, serta ilustrasi artikel 3D 4:3 dalam format WEBP.
+- Perbarui HTML dengan path aset yang benar.
+- Jalankan browser QA desktop/mobile, periksa 30 halaman, tabel, worksheet, footer, watermark, dan navigasi.
+- Lakukan Self Audit dan Independent Final Audit setelah seluruh aset lengkap.
