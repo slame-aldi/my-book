@@ -35,7 +35,7 @@ CRITICAL GATES
 - PDF aktual dan hitungan halaman PDF: BELUM TERVERIFIKASI (PDF bukan output wajib master prompt)
 - Render/print CSS dan tampilan A4: BELUM TERVERIFIKASI
 - Uji formula, stabilitas, mikrobiologi, keamanan, dan izin edar: BELUM TERVERIFIKASI
-- Cover terpisah di repo: menunggu verifikasi setelah upload
+- Cover.svg terpisah tersedia di folder repositori dan kedua HTML merujuk melalui path relatif: LULUS (keberadaan file diverifikasi melalui fetch_file; render visual belum diuji)
 
 SKOR IBES: BELUM DIBERIKAN. Tidak dapat menyatakan PREMIUM–LAYAK JUAL sebelum independent audit dan seluruh critical gate relevan lulus.
 STATUS: DRAFT PRODUKSI — BELUM LULUS FINALISASI PREMIUM.
