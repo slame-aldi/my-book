@@ -7,7 +7,7 @@
 - Penerbit: IdeBisnisPro
 - Branch: main
 - Target: 30 halaman editorial HTML, termasuk cover.
-- Status: BERJALAN — audit sumber dan penguncian kerangka selesai; produksi naskah belum selesai.
+- Status: DRAFT PRODUKSI — naskah HTML 30 halaman, metadata, dan laporan IBES awal sudah tersimpan; aset gambar dan QA final belum selesai.
 
 ## Matriks pemetaan kerangka (30 halaman)
 | Halaman | Isi wajib |
@@ -56,12 +56,22 @@
 - Harga pembanding pasar Desember 2026 akan diperlakukan sebagai snapshot, bukan harga tetap.
 
 ## Status output
-- EBOOK.html: BELUM DIMULAI
-- COVER.webp: BELUM DIMULAI
-- SAMPUL_PRODUK.webp: BELUM DIMULAI
-- METADATA.txt: BELUM DIMULAI
-- LAPORAN_IBES.txt: BELUM DIMULAI
-- assets/: BELUM DIMULAI
+- EBOOK.html: DRAFT TERBUAT — 30 section halaman; belum browser-QA final.
+- COVER.webp: MENUNGGU PEMBUATAN GAMBAR.
+- SAMPUL_PRODUK.webp: MENUNGGU PEMBUATAN GAMBAR.
+- METADATA.txt: TERBUAT.
+- LAPORAN_IBES.txt: TERBUAT — laporan audit awal; bukan kelulusan final.
+- assets/: MENUNGGU GAMBAR ARTIKEL WEBP.
 
 ## Riwayat
 - 2026-12-15: Audit pedoman repositori dan penguncian matriks 30 halaman.
+
+
+## Pembaruan produksi 15 Desember 2026
+- EBOOK.html dibuat dengan 30 section editorial mengikuti alokasi halaman pengguna.
+- METADATA.txt dibuat.
+- LAPORAN_IBES.txt dibuat sebagai laporan produksi dan audit awal.
+- Perhitungan massa air pada batch formula dan HPP simulasi diperiksa ulang dan dikoreksi.
+- Referensi resmi Permenkes 5/2026, OSS KBLI 2025, serta referensi teknis formulasi/kompatibilitas ditautkan di ebook.
+- Gambar belum dibuat sesuai penundaan yang disepakati; tidak ada status Premium/Layak Jual.
+- Browser QA, uji stabilitas, uji mikrobiologi/preservasi, uji kompatibilitas kemasan, dan verifikasi legalitas produk belum dilakukan.
