@@ -1,0 +1,39 @@
+LAPORAN PRODUKSI & IBES — 15 DESEMBER 2026
+Judul: Peluang Bisnis Home Care: Meracik Produk Pembersih Rumah Tangga Laris — Sabun Cuci Piring Cair (Ekonomis & Kental)
+Penulis: Aldian Syahputra
+Repo: slame-aldi/my-book
+Folder: 2026-12-15_Peluang-Bisnis-Home-Care-Sabun-Cuci-Piring
+MASTER PROMPT: MASTER PROMPT PRODUKSI.md (dibaca dari main; SHA de35682607e338a77e9a526d92657194dd771d10)
+BIOGRAFI: biografi aldian syahputra.md (dibaca dari main; SHA 3212fa8f4ec24ce1e512638a4e8882a1f05564de)
+Matriks outline: halaman 1–30 mengikuti alokasi kerangka pengguna; halaman 31 pustaka; halaman 32 profil penulis. Tidak ada pemindahan urutan.
+Proses penulisan: Pass 1 halaman 1–16; Pass 2 halaman 17–32; digabung dalam satu urutan.
+Catatan formula: batch ditetapkan berdasar massa 5 kg/20 kg, bukan asumsi volume 5/20 liter. SLES dan CAPB memakai asumsi kadar aktif yang harus diverifikasi. LABSA pekat tidak dipakai dalam formula pemula; BKC dihindari pada sistem anionik karena potensi inkompatibilitas. Pengawet, NaCl, asam sitrat, dan pewarna ditentukan melalui spesifikasi pemasok/pengujian, bukan dosis universal.
+SELF AUDIT:
+- Struktur 32 section A4: LULUS (struktur HTML dibuat; jumlah halaman hasil cetak belum diverifikasi).
+- Kelengkapan butir outline 1–30: LULUS berdasarkan pemetaan halaman.
+- Tambahan daftar pustaka dan profil penulis: LULUS.
+- Kedalaman dan kepadatan tiap halaman: BELUM TERVERIFIKASI secara visual.
+- Akurasi formula/stabilitas: BELUM TERVERIFIKASI; formula hanya formula awal, wajib diuji.
+- Referensi regulasi resmi ditautkan: LULUS untuk keberadaan tautan; status regulasi terbaru perlu konfirmasi.
+- Cover SVG terpisah: LULUS bila file berhasil tersimpan.
+- Konsistensi dua HTML: LULUS berdasarkan sumber isi yang sama.
+INDEPENDENT FINAL AUDIT: BELUM TERVERIFIKASI. Belum ada render seluruh halaman/tes browser/print preview dalam sesi ini.
+IBES SCORE: BELUM DIBERIKAN. Tidak sah menetapkan skor >=90 sebelum pemeriksaan visual, uji cetak, validasi formula, dan verifikasi legalitas.
+CRITICAL GATES:
+1 seluruh bab ditulis: LULUS (keberadaan konten)
+2 kesalahan substansial: BELUM TERVERIFIKASI
+3 referensi fiktif: LULUS (referensi diambil dari portal resmi/standar yang disebut)
+4 kepadatan tiap halaman: BELUM TERVERIFIKASI
+5 nomor halaman: LULUS pada footer section; cetak aktual belum diuji
+6 daftar isi: LULUS untuk alokasi halaman
+7 watermark tiap halaman: LULUS pada CSS
+8 footer tiap halaman: LULUS pada HTML
+9 HTML digital dapat dibuka: BELUM TERVERIFIKASI
+10 tombol print A4: BELUM TERVERIFIKASI
+11 cover tersedia: LULUS bila tersimpan
+12 cover dipanggil relatif: cover SVG disimpan terpisah; HTML cover inline pada halaman cover, belum memakai aset cover sebagai img. GAGAL terhadap gate pemanggilan aset cover relatif.
+TEMUAN PENTING:
+- Formula memerlukan validasi laboratorium, stabilitas, mikrobiologi dan kompatibilitas sebelum dijual.
+- HTML memakai ilustrasi cover vektor inline; COVER.svg tersedia terpisah untuk listing, tetapi belum dipanggil oleh HTML melalui path relatif.
+- Jumlah halaman PDF tidak dinyatakan karena PDF bukan output wajib dan print preview belum diuji.
+KEPUTUSAN: DRAFT PRODUKSI — BELUM DINYATAKAN PREMIUM/LAYAK JUAL sampai semua audit dan pengujian selesai.
