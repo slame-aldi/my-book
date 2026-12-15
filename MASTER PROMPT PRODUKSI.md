@@ -224,43 +224,31 @@ Hasil akhir harus menjadi satu ebook utuh.
 
 ---
 
-# BAGIAN 9. OUTPUT HTML — KEBIJAKAN TERBARU
+# BAGIAN 9. OUTPUT HTML — SATU FILE DIGITAL
 
-Setiap ebook wajib menghasilkan DUA file HTML terpisah. File PDF bukan output wajib dan tidak boleh dipaksakan jika hasil konversinya merusak layout.
+Setiap ebook wajib menghasilkan **satu file HTML digital**, yaitu `EBOOK.html`. Tidak membuat `EBOOK_PRINT.html`, versi HTML cetak, tombol cetak, atau fitur simpan sebagai PDF. PDF bukan output penyerahan dan tidak dibuat kecuali pengguna secara terpisah meminta PDF.
 
-### FILE 1: EBOOK.html — EBOOK DIGITAL MURNI
-
-Versi utama untuk pembacaan digital, tanpa kontrol cetak/unduh PDF.
+### EBOOK.html — EBOOK DIGITAL
 
 Wajib memiliki:
 - Struktur HTML semantik dan responsif.
 - Navigasi bab dan daftar isi interaktif.
 - Tipografi nyaman dibaca di desktop dan ponsel.
 - Struktur teks ramah Text-to-Audio/screen reader.
-- Tidak memuat tombol print, download PDF, atau instruksi cetak.
+- Tidak memuat tombol print, download PDF, instruksi cetak, atau kontrol ekspor PDF.
 - Aset gambar menggunakan path relatif yang valid di folder produk.
-
-### FILE 2: EBOOK_PRINT.html — EBOOK HTML DENGAN FITUR CETAK BROWSER
-
-Versi HTML terpisah dengan isi konsisten terhadap EBOOK.html dan dilengkapi fitur cetak atau simpan sebagai PDF melalui browser.
-
-Wajib memiliki:
-- Tombol "Cetak / Simpan sebagai PDF" yang menjalankan window.print().
-- Petunjuk bahwa pengguna dapat memilih "Save as PDF" pada dialog cetak browser.
-- Print CSS A4, margin aman, page-break, footer/nomor halaman bila didukung secara stabil.
-- Aturan break-inside untuk menjaga tabel, gambar, kartu, dan worksheet tidak terpotong secara buruk.
-- Tampilan layar responsif dan tombol tidak ikut tercetak.
-- Jangan mengklaim PDF telah berhasil dibuat; pengguna sendiri yang memilih tujuan cetak dari browser.
+- Satu sumber isi final yang konsisten; jangan membuat versi cetak terpisah.
 
 ### KETENTUAN ASET COVER
 
-- Cover wajib dibuat sebagai file gambar terpisah, utamakan PNG resolusi tinggi atau SVG valid.
-- Cover wajib diunggah dan disimpan di folder produksi ebook yang sama di repositori.
-- Kedua HTML harus menggunakan aset cover dari folder tersebut melalui path relatif.
-- Verifikasi bahwa file cover benar-benar tersedia di repositori dan dapat dibuka.
+- Cover halaman buku wajib berupa file gambar terpisah berformat `.webp`.
+- Jika sampul produk/etalase diminta atau dibuat, aset tersebut juga wajib berformat `.webp`.
+- Jangan gunakan PNG atau SVG sebagai format output cover/sampul.
+- Simpan aset di folder produksi ebook dan gunakan path relatif yang valid dari HTML bila ditampilkan di dalam ebook.
+- Verifikasi bahwa setiap file WEBP benar-benar tersedia dan dapat dibuka.
 - Jangan hanya menyematkan cover sebagai CSS/HTML tanpa file aset terpisah.
 
-Kedua HTML dan aset cover harus benar-benar dibuat, disimpan, dan diperiksa.
+Output utama adalah EBOOK.html dan aset pendukung yang ditentukan dalam kebijakan penyerahan. 
 
 # BAGIAN 10. REFERENSI DAN SUMBER PUSTAKA
 
@@ -319,136 +307,64 @@ Target kelulusan resmi IdeBisnisPro adalah minimal 90 poin.
 # BAGIAN 12. DUA TAHAP AUDIT WAJIB
 
 ## AUDIT TAHAP 1: SELF AUDIT
-
-Dilakukan oleh AI setelah penulisan draft selesai.
-
-AI berperan sebagai penulis sekaligus editor yang memeriksa hasil pekerjaannya sendiri.
-
-Periksa:
-
-1. Kelengkapan materi.
-2. Kedalaman pembahasan.
-3. Struktur dan alur.
-4. Pengulangan materi.
-5. Akurasi informasi.
-6. Kebenaran referensi.
-7. Kualitas bahasa.
-8. Kepadatan halaman.
-9. Konsistensi desain.
-10. Kesesuaian dengan kerangka yang disetujui.
-
-Buat daftar temuan dan lakukan revisi.
-
-Hasil audit tahap 1 harus didokumentasikan.
-
-Jangan melanjutkan finalisasi jika masih terdapat kekurangan substansial yang belum diperbaiki.
+Dilakukan oleh AI setelah penulisan draft selesai. Periksa kelengkapan materi, kedalaman pembahasan, struktur, akurasi, referensi, bahasa, kepadatan, desain, dan kesesuaian dengan kerangka. Dokumentasikan temuan dan revisi.
 
 ## AUDIT TAHAP 2: INDEPENDENT FINAL AUDIT
+Setelah file final dibuat, lakukan audit sebagai auditor independen. Periksa isi lengkap, struktur halaman, daftar isi, referensi, kepadatan, footer, watermark, nomor halaman, file EBOOK.html, serta aset WEBP. Uji HTML digital pada browser sejauh fasilitas tersedia.
 
-Setelah seluruh file final selesai dibuat, lakukan audit kedua.
+Auditor wajib memberikan skor terpisah dari Self Audit. Audit akhir harus berdasarkan pemeriksaan nyata. Jika suatu aspek tidak dapat diuji, tandai BELUM TERVERIFIKASI. Jangan mengklaim telah lulus.
 
-Pada tahap ini AI wajib berganti peran menjadi AUDITOR INDEPENDEN.
-
-Auditor tidak boleh sekadar menyetujui hasil penulis.
-
-Auditor harus menilai secara kritis dan menggunakan standar IBES yang sama.
-
-Lakukan pemeriksaan langsung terhadap:
-
-1. Isi ebook lengkap.
-2. Struktur dan urutan halaman.
-3. Kebenaran daftar isi.
-4. Referensi.
-5. Kepadatan halaman.
-6. Footer dan watermark.
-7. Nomor halaman.
-8. File EBOOK.HTML.
-9. File EBOOK_PRINT.HTML.
-10. Hasil render atau cetak PDF jika fasilitas pengujian tersedia.
-
-Auditor wajib memberikan skor secara terpisah.
-
-Jangan menggunakan skor audit tahap 1 sebagai pengganti audit tahap 2.
-
-Audit akhir harus berdasarkan bukti pemeriksaan nyata.
-
-Jika suatu aspek tidak dapat diuji, tandai sebagai belum terverifikasi. Jangan mengklaim telah lulus.
-
----
 
 # BAGIAN 13. CRITICAL GATE
 
-Selain skor, ebook harus melewati seluruh pemeriksaan wajib berikut:
-
+Selain skor, ebook harus melewati pemeriksaan wajib berikut:
 1. Seluruh bab selesai.
 2. Tidak ada kesalahan materi substansial yang belum diperbaiki.
 3. Tidak ada referensi fiktif.
-4. Setiap halaman isi memenuhi standar kelengkapan editorial, keterbacaan, dan pemanfaatan ruang yang wajar; jangan mengklaim persentase area tanpa pengukuran yang dapat dijelaskan.
-5. Nomor halaman benar.
-6. Daftar isi sesuai.
-7. Watermark tersedia di setiap halaman.
-8. Footer IdeBisnisPro tersedia.
-9. HTML dapat dibuka.
-10. EBOOK_PRINT.html dapat dibuka di browser dan tombol Print menjalankan dialog cetak; aturan cetak A4 diuji sejauh fasilitas tersedia.
-11. COVER image tersedia di folder repositori dan dapat dibuka.
-12. Kedua HTML memuat cover melalui path relatif yang valid.
+4. Setiap halaman isi memenuhi standar kelengkapan editorial dan keterbacaan.
+5. Nomor halaman dan daftar isi sesuai sistem halaman editorial HTML.
+6. Watermark dan footer IdeBisnisPro tersedia secara konsisten sesuai desain.
+7. EBOOK.html dapat dibuka dan navigasi internal berfungsi.
+8. COVER.webp tersedia di folder repositori dan dapat dibuka.
+9. Jika SAMPUL_PRODUK.webp dibuat, file tersebut tersedia dan dapat dibuka.
+10. Path aset WEBP yang digunakan HTML valid.
 
-Setiap poin harus memiliki status LULUS atau GAGAL.
-
-Jika satu Critical Gate gagal, ebook tidak boleh dinyatakan Premium – Layak Jual, berapa pun skor totalnya.
-
----
+Setiap poin harus berstatus LULUS, GAGAL, atau BELUM TERVERIFIKASI. Jika satu Critical Gate gagal atau belum terverifikasi, ebook tidak boleh dinyatakan Premium – Layak Jual.
 
 
+# BAGIAN 14. KONTROL JUMLAH HALAMAN DAN VERIFIKASI HTML
 
----
-
-# BAGIAN 14. KONTROL JUMLAH HALAMAN DAN VERIFIKASI PDF (WAJIB)
-
-Jumlah halaman adalah spesifikasi produksi yang harus dipenuhi dan dibuktikan, bukan perkiraan berdasarkan panjang HTML atau jumlah bab.
+Jumlah halaman editorial HTML adalah spesifikasi produksi yang harus dipenuhi dan dibuktikan. Jangan menyamakan jumlah section HTML dengan jumlah halaman PDF.
 
 ## 14.1 Penetapan target
+1. Gunakan target halaman yang secara eksplisit diminta pengguna.
+2. Pastikan target yang dimaksud adalah halaman editorial HTML; jangan mengasumsikan target PDF.
+3. Buat alokasi halaman per bagian yang totalnya sama dengan target.
+4. Nyatakan apakah cover, halaman judul, daftar isi, referensi, profil penulis, dan penutup termasuk dalam target.
+5. Jangan mengubah target tanpa persetujuan pengguna.
 
-1. Gunakan jumlah halaman yang secara eksplisit diminta pengguna.
-2. Jika pengguna menetapkan 30 halaman, pastikan apakah yang dimaksud 30 halaman editorial HTML atau 30 halaman PDF A4; jangan mengasumsikan PDF bila tidak diminta.
-3. Sebelum menulis, buat alokasi halaman per bagian yang totalnya sama dengan target.
-4. Nyatakan dengan jelas apakah cover, halaman judul, daftar isi, referensi, profil penulis, dan penutup termasuk dalam target. Jika pengguna tidak memberi aturan berbeda, hitung seluruh halaman PDF termasuk cover dan halaman penutup.
-5. Jangan mengubah target halaman tanpa persetujuan pengguna.
-
-## 14.2 Hitung dari PDF aktual
-
-1. Tentukan jenis target halaman: halaman editorial HTML atau halaman PDF A4.
-2. Untuk target editorial HTML, hitung elemen halaman yang benar-benar ditetapkan dalam HTML (misalnya section.page) dan verifikasi jumlahnya.
-3. Untuk target PDF, hitung hanya dari PDF yang benar-benar dibuat dan diperiksa.
-4. Jangan menyamakan jumlah section HTML dengan jumlah halaman PDF.
-5. Catat target, jenis hitungan, hasil aktual, metode verifikasi, dan selisihnya dalam LAPORAN_IBES.
-6. Jika output atau hitungan belum dapat diperiksa, statusnya BELUM TERVERIFIKASI.
+## 14.2 Verifikasi halaman HTML
+1. Hitung elemen halaman editorial yang benar-benar ditetapkan dalam HTML (misalnya `section.page`).
+2. Catat target, hasil aktual, metode verifikasi, dan selisihnya dalam LAPORAN_IBES.
+3. Jika struktur HTML tidak menggunakan pembungkus halaman eksplisit, jelaskan metode hitung yang digunakan.
+4. Jumlah halaman PDF tidak termasuk dalam ruang lingkup output standar. Jika pengguna meminta PDF secara terpisah, perlakukan sebagai permintaan tambahan dan konfirmasi spesifikasinya.
 
 ## 14.3 Jika jumlah halaman kurang atau berlebih
-
-Jika jumlah halaman aktual tidak sesuai target:
-1. Jangan mengubah ukuran huruf, margin, atau spasi secara ekstrem hanya untuk memanipulasi jumlah halaman.
-2. Jika halaman kurang, kembangkan materi secara substantif: penjelasan konsep, langkah penerapan, contoh kontekstual, studi kasus, simulasi angka, analisis risiko, checklist, latihan, atau worksheet yang benar-benar berguna.
-3. Jika halaman berlebih, rapikan pengulangan, struktur, tabel, dan pemenggalan halaman tanpa menghilangkan materi penting.
-4. Perbarui HTML digital dan HTML cetak agar isi tetap konsisten.
-5. Buat ulang PDF dan hitung ulang sampai target tercapai.
-6. Setiap perubahan harus diikuti pengujian ulang, bukan hanya memperbarui laporan.
+Jika jumlah halaman aktual tidak sesuai target, kembangkan atau rapikan materi secara substantif tanpa manipulasi ukuran huruf/margin dan tanpa menghilangkan materi penting. Perubahan harus diikuti penghitungan ulang HTML.
 
 ## 14.4 Kepadatan halaman
+1. Setiap halaman isi harus utuh, bernilai, dan terisi secara editorial.
+2. Nilai kepadatan secara kualitatif berdasarkan uraian, contoh, tabel, diagram, studi kasus, langkah kerja, rangkuman, latihan, dan worksheet.
+3. Jangan menjejalkan teks atau menghapus ruang napas.
+4. Halaman khusus seperti cover, judul, hak cipta, daftar isi, pembatas bab, ilustrasi penuh, dan worksheet boleh memakai komposisi khusus sesuai fungsinya.
+5. Jangan gunakan repetisi atau paragraf pengisi.
+6. Worksheet harus memiliki instruksi, kolom proporsional, dan ruang jawaban cukup.
+7. Audit kepadatan dilakukan per halaman dan temuan dicatat.
 
-1. Setiap halaman isi harus terasa utuh, bernilai, dan terisi secara editorial; jangan membiarkan halaman kosong atau setengah kosong tanpa alasan desain yang jelas.
-2. Nilai kepadatan secara kualitatif berdasarkan materi bermakna seperti uraian, contoh, tabel, diagram, foto fungsional, studi kasus, langkah kerja, rangkuman, latihan, dan worksheet. Jangan mengklaim persentase pemanfaatan area kecuali benar-benar diukur dengan metode yang dijelaskan.
-3. Jangan menjejalkan teks atau menghapus ruang napas demi memenuhi angka persentase. Jaga hierarki visual, margin aman, ukuran huruf, leading, jarak paragraf, dan kenyamanan baca.
-4. Halaman khusus seperti cover, halaman judul, hak cipta, daftar isi, pembatas bab, halaman ilustrasi penuh, dan worksheet/formulir kosong boleh memakai komposisi khusus. Pengecualian harus sesuai fungsi halaman dan dicatat.
-5. Jika satu topik tidak cukup untuk mengisi halaman secara bermakna, kembangkan dengan penjelasan tambahan, contoh terapan, studi kasus, tabel perbandingan, simulasi, risiko, checklist, atau latihan yang relevan. Jangan gunakan repetisi atau paragraf pengisi.
-6. Worksheet harus mengisi ruang secara fungsional: instruksi, contoh bila diperlukan, kolom yang proporsional, dan ruang tulis yang cukup; jangan memadatkan formulir hingga sulit digunakan.
-7. Audit kepadatan dilakukan per halaman, bukan berdasarkan rata-rata seluruh buku. Catat halaman yang tidak memenuhi standar dan revisi sebelum finalisasi.
-
----
 
 # BAGIAN 15. STANDAR WORKSHEET DAN AUDIT VISUAL
 
-Worksheet adalah alat kerja pembaca, bukan sekadar tabel dekoratif. Setiap worksheet harus siap digunakan secara digital maupun dicetak.
+Worksheet adalah alat kerja pembaca, bukan sekadar tabel dekoratif. Setiap worksheet harus nyaman digunakan secara digital dan tetap memiliki struktur yang rapi bila pembaca memilih mencetak dari perangkatnya sendiri.
 
 Untuk setiap worksheet:
 1. Beri judul dan tujuan penggunaan yang jelas.
@@ -460,50 +376,41 @@ Untuk setiap worksheet:
 7. Pastikan baris header tabel berulang pada halaman lanjutan bila diperlukan.
 8. Hindari pemisahan satu baris/field dari label atau instruksinya.
 9. Untuk worksheet multi-halaman, tampilkan identitas worksheet dan nomor halaman/kelanjutan.
-10. Pastikan formulir tetap dapat dibaca pada layar ponsel dan saat dicetak A4.
+10. Pastikan formulir tetap dapat dibaca pada layar ponsel dan desktop; jangan membuat fitur cetak khusus dalam HTML.
 
 ## Audit visual wajib
 
-1. Render PDF menjadi gambar halaman atau gunakan fasilitas preview PDF yang tersedia.
-2. Periksa seluruh halaman, bukan hanya halaman pertama atau beberapa sampel.
+1. Periksa tampilan EBOOK.html pada browser desktop dan ukuran layar ponsel.
+2. Periksa seluruh halaman editorial HTML, bukan hanya halaman pertama atau beberapa sampel.
 3. Periksa secara khusus semua halaman worksheet, tabel, gambar, cover, daftar isi, dan halaman dengan banyak elemen.
 4. Cari teks bertumpuk, tabel terpotong, kolom terlalu sempit, elemen keluar margin, ruang tulis tidak cukup, pemisahan halaman yang buruk, dan halaman kosong yang tidak disengaja.
 5. Catat nomor halaman dan bukti/temuan setiap masalah.
-6. Perbaiki sumber HTML, buat ulang PDF, lalu periksa kembali halaman yang terdampak dan keseluruhan dokumen.
+6. Perbaiki sumber HTML, muat ulang di browser, lalu periksa kembali halaman yang terdampak dan keseluruhan dokumen.
 7. Jika fasilitas render/preview tidak tersedia, tandai audit visual sebagai BELUM TERVERIFIKASI. Jangan mengklaim worksheet atau layout telah lulus.
 
 ---
 
 # BAGIAN 16. CHECKLIST FINAL PRODUKSI DAN STATUS KELULUSAN
 
-Gunakan checklist berbasis bukti berikut sebelum menyatakan produksi selesai:
-
 - [ ] Kerangka telah disetujui pengguna.
 - [ ] Seluruh materi dan bab selesai.
-- [ ] Target halaman dan alokasi halaman ditetapkan.
-- [ ] EBOOK.html dibuat dan diuji dibuka.
-- [ ] EBOOK_PRINT.html dibuat dan diuji untuk cetak A4.
-- [ ] EBOOK_PRINT.html memiliki tombol Print / Simpan sebagai PDF yang diuji di browser.
-- [ ] PDF tidak diwajibkan; bila dibuat untuk pengujian, hasilnya diperiksa dan tidak diserahkan sebagai produk kecuali layak.
-- [ ] Setiap halaman isi telah diperiksa satu per satu untuk kelengkapan, nilai editorial, keterbacaan, dan ruang kosong yang tidak disengaja; pengecualian desain dicatat.
-- [ ] Semua worksheet telah diperiksa secara visual.
-- [ ] Tabel, gambar, footer, watermark, dan nomor halaman tidak rusak/terpotong.
-- [ ] Daftar isi dan nomor halaman sesuai sistem pagination output final; jika PDF dibuat, cocokkan kembali dengan PDF aktual.
-- [ ] Referensi diverifikasi dan tidak fiktif.
-- [ ] Cover terpisah tersedia dan telah diunggah ke folder repositori.
-- [ ] Kedua HTML memuat cover melalui path relatif yang valid.
-- [ ] Metadata produk tersedia dan menyebut jenis serta jumlah halaman yang benar-benar diverifikasi (HTML editorial atau PDF).
-- [ ] Self Audit selesai dan didokumentasikan.
-- [ ] Independent Final Audit selesai dan didokumentasikan.
+- [ ] Target halaman editorial HTML dan alokasinya ditetapkan.
+- [ ] EBOOK.html dibuat dan diuji dibuka di browser.
+- [ ] Navigasi bab dan tautan daftar isi berfungsi.
+- [ ] Setiap halaman isi diperiksa untuk kelengkapan, keterbacaan, dan ruang kosong yang tidak disengaja.
+- [ ] Semua worksheet, tabel, dan gambar diperiksa.
+- [ ] Footer, watermark, dan nomor halaman konsisten.
+- [ ] COVER.webp tersedia dan dapat dibuka.
+- [ ] SAMPUL_PRODUK.webp tersedia jika diminta/dibuat.
+- [ ] Path aset WEBP valid.
+- [ ] Metadata menyebut jumlah halaman editorial HTML yang benar-benar diverifikasi.
+- [ ] Self Audit dan Independent Final Audit didokumentasikan.
 - [ ] Skor IBES minimal 90/100.
 - [ ] Seluruh Critical Gate lulus.
 - [ ] Laporan IBES mencerminkan hasil pemeriksaan nyata.
 
-Status setiap butir hanya boleh: LULUS, GAGAL, atau BELUM TERVERIFIKASI.
+Status setiap butir: LULUS, GAGAL, atau BELUM TERVERIFIKASI. Jangan mengubah BELUM TERVERIFIKASI menjadi LULUS tanpa pengujian nyata.
 
-Dilarang mengubah status BELUM TERVERIFIKASI menjadi LULUS tanpa pengujian nyata. Jika ada butir GAGAL atau BELUM TERVERIFIKASI, nyatakan produk belum lulus finalisasi premium. File yang sudah dibuat boleh diserahkan sebagai draft/revisi, tetapi statusnya harus dijelaskan dengan jujur.
-
----
 
 # BAGIAN 17. REPOSITORY-FIRST DAN PENGELOLAAN FILE
 
@@ -588,19 +495,18 @@ Keputusan PREMIUM hanya boleh diberikan jika:
 
 # BAGIAN 21. PENYERAHAN PRODUK
 
-Hasil produksi wajib diserahkan dan disimpan dalam folder repositori:
+Hasil produksi wajib disimpan dalam folder repositori:
+1. `EBOOK.html` — satu-satunya file ebook HTML, versi digital responsif dan ramah Text-to-Audio.
+2. `COVER.webp` — cover halaman buku terpisah, wajib.
+3. `SAMPUL_PRODUK.webp` — aset etalase/marketplace terpisah jika diminta atau dibuat.
+4. `METADATA.txt` — judul, subjudul, penulis, deskripsi singkat, daftar isi ringkas, kata kunci SEO, serta jumlah halaman editorial HTML yang diverifikasi.
+5. `LAPORAN_IBES.txt` — laporan audit, pengujian, temuan, dan status.
+6. `README.md` — identitas proyek, daftar file, sumber, versi, dan status produksi.
 
-1. EBOOK.html — versi digital murni, responsif, dan ramah Text-to-Audio.
-2. EBOOK_PRINT.html — versi HTML dengan tombol Print / Simpan sebagai PDF melalui browser.
-3. COVER.png atau COVER.svg — aset sampul terpisah untuk marketplace; wajib berada di folder repositori.
-4. METADATA.txt — judul, subjudul, penulis, deskripsi singkat, daftar isi ringkas, kata kunci SEO, serta target halaman dan hasil verifikasi struktur HTML.
-5. LAPORAN_IBES.txt — laporan audit dan hasil pengujian.
+Tidak membuat EBOOK_PRINT.html atau PDF sebagai output standar. Jika pengguna secara terpisah meminta PDF, tangani sebagai permintaan tambahan sesuai spesifikasi baru yang disepakati.
 
-PDF bukan file penyerahan wajib. Jika pengguna meminta PDF atau PDF dibuat untuk pengujian internal, nyatakan tujuan/statusnya dan periksa jumlah halaman serta tampilannya. Jangan menyerahkan atau menautkan PDF yang belum diperiksa.
+Sertakan ringkasan produksi, daftar file dan status ketersediaannya, status audit, skor akhir, serta keputusan kelayakan jual. Jangan menyatakan pekerjaan selesai sebelum file benar-benar tersedia dan diverifikasi.
 
-Sertakan ringkasan produksi: judul, subjudul, penulis, target halaman dan cara verifikasi halaman HTML, jumlah bab, daftar file dan status ketersediaannya di repositori, status audit, skor akhir, serta keputusan kelayakan jual.
-
-Semua file wajib benar-benar dibuat, disimpan di folder repositori, dan diverifikasi melalui tautan/path yang tepat. Jangan menyatakan pekerjaan selesai jika file belum tersedia.
 
 # BAGIAN 22. PRINSIP UTAMA IDEBISNISPRO
 
@@ -717,18 +623,17 @@ Setiap kali melanjutkan pekerjaan setelah jeda atau pada percakapan baru:
 Struktur proyek produksi menggunakan satu folder bertanggal:
 `YYYY-MM-DD_Judul-Ebook/`
 
-Di dalamnya, gunakan file berikut sesuai kebutuhan dan status proyek:
-- `EBOOK.html` — versi digital.
-- `EBOOK_PRINT.html` — versi cetak browser.
-- `COVER.png` atau `COVER.svg` — cover terpisah.
+Di dalamnya:
+- `EBOOK.html` — satu-satunya file ebook HTML digital.
+- `COVER.webp` — cover halaman buku terpisah, wajib.
+- `SAMPUL_PRODUK.webp` — aset etalase terpisah jika diminta/dibuat.
 - `METADATA.txt` — metadata produk.
 - `LAPORAN_IBES.txt` — audit, pengujian, temuan, dan status.
 - `README.md` — identitas proyek, daftar file, sumber, versi, dan status produksi.
 - Folder `assets/` — aset tambahan yang memang digunakan, bila diperlukan.
 
-Jangan membuat file kosong sebagai bukti pekerjaan selesai. Jangan membuat PDF kecuali pengguna meminta atau PDF diperlukan untuk pengujian yang dapat dilakukan; ikuti kebijakan output PDF pada Bagian 9, 14, 16, dan 21. Jika struktur contoh lulus yang telah disetujui pengguna berbeda, perbarui bagian ini hanya setelah pengguna menyetujui standar hasil audit contoh tersebut.
+Jangan membuat EBOOK_PRINT.html atau PDF sebagai output standar. Jangan membuat file kosong sebagai bukti pekerjaan selesai.
 
----
 
 # BAGIAN 25. ATURAN PEMELIHARAAN MASTER PROMPT
 
@@ -740,6 +645,38 @@ Jangan membuat file kosong sebagai bukti pekerjaan selesai. Jangan membuat PDF k
 6. Laporkan commit dan tautan file yang berhasil diverifikasi.
 
 ---
+# BAGIAN 26. STANDAR DESAIN & OUTPUT BERDASARKAN CONTOH YANG DISETUJUI
+
+Bagian ini menggunakan contoh pada folder CONTOH LULUS sebagai bukti acuan.
+
+## 26.1 Prinsip
+1. Contoh adalah acuan mutu dan pola penyajian, bukan template yang disalin mentah.
+2. Pertahankan identitas IdeBisnisPro dan keterbacaan editorial.
+3. Warna aksen, ilustrasi, dan visual produk boleh menyesuaikan topik.
+4. Pisahkan cover halaman buku dari gambar promosi/etalase marketplace.
+5. Jangan mengklaim aspek yang tidak tampak atau tidak tersedia pada contoh sebagai standar yang sudah terbukti.
+
+## 26.2 Halaman isi
+Gunakan halaman editorial dengan batas jelas, hierarki judul, paragraf nyaman dibaca, tabel, kotak catatan, navigasi internal, dan footer konsisten. Worksheet harus memiliki instruksi, label, serta ruang jawaban memadai.
+
+## 26.3 Aset cover — format wajib
+1. Cover halaman buku wajib disimpan sebagai `COVER.webp`.
+2. Sampul produk/etalase wajib disimpan sebagai `SAMPUL_PRODUK.webp` jika diminta atau dibuat.
+3. Kedua aset merupakan file terpisah dengan fungsi berbeda.
+4. PNG dan SVG tidak digunakan sebagai format output cover/sampul.
+5. Periksa teks cover pada ukuran tampilan sebenarnya agar tidak terpotong atau bertumpuk.
+
+## 26.4 Output dan batas bukti
+1. Output standar adalah satu file HTML digital: `EBOOK.html`. Tidak membuat `EBOOK_PRINT.html` atau versi HTML cetak.
+2. Contoh yang tersedia hanya memuat `EbookHTML.html`; tidak ditemukan file HTML cetak terpisah. Contoh ini tidak membuktikan tampilan atau fitur HTML cetak.
+3. Contoh memuat `CoverHalaman.webp` dan `SampulProduk.webp` sebagai dua aset dengan fungsi berbeda.
+4. Metadata dan laporan harus konsisten dengan file yang benar-benar ada.
+5. PDF bukan bagian dari output standar. Jika pengguna memintanya secara terpisah, perlakukan sebagai permintaan tambahan.
+
+## 26.5 Konflik
+Instruksi terbaru pengguna untuk proyek saat ini mengesampingkan ketentuan umum yang bertentangan. Standar ini tidak boleh ditafsirkan sebagai kewajiban membuat versi cetak.
+
+
 # BAGIAN 26. STANDAR DESAIN & OUTPUT BERDASARKAN CONTOH YANG DISETUJUI
 
 Bagian ini menggunakan contoh pada folder CONTOH LULUS sebagai bukti acuan. Rincian observasi dicatat dalam CONTOH LULUS/STANDAR DESAIN DAN OUTPUT.md dan CONTOH LULUS/REFERENSI EBOOK LULUS.md.
