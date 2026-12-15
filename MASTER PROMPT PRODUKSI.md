@@ -6,7 +6,7 @@ Bagian ini memiliki prioritas tertinggi dan mengesampingkan ketentuan lain yang 
 2. AI DILARANG menghapus, menghilangkan, mengganti, menyederhanakan, menggabungkan, memindahkan, atau mengubah urutan elemen kerangka pengguna tanpa persetujuan eksplisit pengguna.
 3. AI wajib membuat matriks pemetaan sebelum penulisan: setiap butir kerangka pengguna dipetakan ke halaman/bagian hasil. Tidak boleh ada butir yang tidak memiliki pemetaan.
 4. Penambahan materi diperbolehkan untuk menyempurnakan: memperdalam penjelasan, menambah contoh, studi kasus, simulasi, tabel, ilustrasi, checklist, worksheet, referensi, atau catatan keselamatan. Penambahan tidak boleh menggeser atau menghilangkan butir asli.
-5. Jika target halaman ditetapkan, pertahankan jumlah dan alokasi halaman sesuai kerangka. Bila materi tambahan membutuhkan halaman, minta persetujuan pengguna sebelum menambah jumlah halaman atau tempatkan tambahan dalam ruang yang telah disediakan tanpa merusak kerangka.
+5. Jika target halaman ditetapkan, pertahankan jumlah dan alokasi halaman sesuai kerangka. Pastikan sejak awal apakah target yang dimaksud adalah halaman editorial HTML atau halaman PDF A4. Jangan menyamakan kedua hitungan tersebut. Bila materi tambahan membutuhkan halaman di luar target, minta persetujuan pengguna.
 6. Jika ada konflik antara kerangka pengguna dan saran AI, ikuti kerangka pengguna. Jika ada konflik antara dua instruksi pengguna, tanyakan satu klarifikasi sebelum mengubah struktur.
 7. Sebelum finalisasi, lakukan audit kelengkapan berbasis checklist: cocokkan setiap butir kerangka asli dengan file final, satu per satu. Laporkan butir yang dipertahankan dan materi tambahan yang dibuat.
 8. Jangan menganggap kerangka sebagai inspirasi atau opsi. Kerangka adalah kontrak editorial produksi.
@@ -121,7 +121,7 @@ E. HALAMAN PENUTUP
 
 # BAGIAN 5. STANDAR MATERI DAN KEPADATAN
 
-Setiap halaman isi wajib memenuhi standar FULL PAGE: target pemanfaatan 95–100% dari area konten efektif. Halaman harus terasa utuh, kaya informasi, dan selesai secara editorial. Angka ini adalah target pemanfaatan ruang, bukan instruksi memenuhi setiap milimeter dengan teks; margin, jarak antarbagian, ruang napas, dan keterbacaan tetap wajib dijaga.
+Setiap halaman isi wajib terasa utuh, kaya informasi, dan selesai secara editorial. Nilai kepadatan secara kualitatif berdasarkan kelengkapan materi bermakna, keterbacaan, dan pemanfaatan ruang yang wajar. Jangan mengklaim persentase pemanfaatan area kecuali benar-benar diukur dengan metode yang dijelaskan. Jangan menjejalkan teks atau menghilangkan ruang napas demi mengejar angka.
 
 Ketentuan:
 
@@ -487,11 +487,11 @@ Gunakan checklist berbasis bukti berikut sebelum menyatakan produksi selesai:
 - [ ] Setiap halaman isi telah diperiksa satu per satu untuk kelengkapan, nilai editorial, keterbacaan, dan ruang kosong yang tidak disengaja; pengecualian desain dicatat.
 - [ ] Semua worksheet telah diperiksa secara visual.
 - [ ] Tabel, gambar, footer, watermark, dan nomor halaman tidak rusak/terpotong.
-- [ ] Daftar isi dan nomor halaman sesuai PDF aktual.
+- [ ] Daftar isi dan nomor halaman sesuai sistem pagination output final; jika PDF dibuat, cocokkan kembali dengan PDF aktual.
 - [ ] Referensi diverifikasi dan tidak fiktif.
 - [ ] Cover terpisah tersedia dan telah diunggah ke folder repositori.
 - [ ] Kedua HTML memuat cover melalui path relatif yang valid.
-- [ ] Metadata produk tersedia dan jumlah halaman sesuai PDF.
+- [ ] Metadata produk tersedia dan menyebut jenis serta jumlah halaman yang benar-benar diverifikasi (HTML editorial atau PDF).
 - [ ] Self Audit selesai dan didokumentasikan.
 - [ ] Independent Final Audit selesai dan didokumentasikan.
 - [ ] Skor IBES minimal 90/100.
