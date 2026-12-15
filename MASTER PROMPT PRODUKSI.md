@@ -288,7 +288,7 @@ PREMIUM – LAYAK JUAL.
 6. Desain dan layout profesional: 10 poin.
 7. Kepadatan dan konsistensi halaman: 10 poin.
 8. Identitas merek IdeBisnisPro: 5 poin.
-9. Kualitas teknis HTML dan fitur cetak/output PDF jika diminta: 5 poin.
+9. Kualitas teknis HTML dan integrasi aset gambar WEBP: 5 poin.
 10. Kelengkapan produk komersial: 5 poin.
 
 TOTAL: 100 POIN.
@@ -310,7 +310,7 @@ Target kelulusan resmi IdeBisnisPro adalah minimal 90 poin.
 Dilakukan oleh AI setelah penulisan draft selesai. Periksa kelengkapan materi, kedalaman pembahasan, struktur, akurasi, referensi, bahasa, kepadatan, desain, dan kesesuaian dengan kerangka. Dokumentasikan temuan dan revisi.
 
 ## AUDIT TAHAP 2: INDEPENDENT FINAL AUDIT
-Setelah file final dibuat, lakukan audit sebagai auditor independen. Periksa isi lengkap, struktur halaman, daftar isi, referensi, kepadatan, footer, watermark, nomor halaman, file EBOOK.html, serta aset WEBP. Uji HTML digital pada browser sejauh fasilitas tersedia.
+Setelah file final dibuat, lakukan audit sebagai auditor independen. Periksa isi lengkap, struktur halaman, daftar isi, referensi, kepadatan, footer, watermark, nomor halaman, file EBOOK.html, serta seluruh aset gambar WEBP termasuk cover, mockup buku, dan gambar artikel. Uji HTML digital pada browser sejauh fasilitas tersedia.
 
 Auditor wajib memberikan skor terpisah dari Self Audit. Audit akhir harus berdasarkan pemeriksaan nyata. Jika suatu aspek tidak dapat diuji, tandai BELUM TERVERIFIKASI. Jangan mengklaim telah lulus.
 
@@ -327,7 +327,7 @@ Selain skor, ebook harus melewati pemeriksaan wajib berikut:
 7. EBOOK.html dapat dibuka dan navigasi internal berfungsi.
 8. COVER.webp tersedia di folder repositori dan dapat dibuka.
 9. Jika SAMPUL_PRODUK.webp dibuat, file tersebut tersedia dan dapat dibuka.
-10. Path aset WEBP yang digunakan HTML valid.
+10. Path aset WEBP yang digunakan HTML valid.\n11. Semua gambar mengikuti jenis, rasio aspek, dan format WEBP sesuai Bagian 27.
 
 Setiap poin harus berstatus LULUS, GAGAL, atau BELUM TERVERIFIKASI. Jika satu Critical Gate gagal atau belum terverifikasi, ebook tidak boleh dinyatakan Premium – Layak Jual.
 
@@ -398,7 +398,7 @@ Untuk setiap worksheet:
 - [ ] EBOOK.html dibuat dan diuji dibuka di browser.
 - [ ] Navigasi bab dan tautan daftar isi berfungsi.
 - [ ] Setiap halaman isi diperiksa untuk kelengkapan, keterbacaan, dan ruang kosong yang tidak disengaja.
-- [ ] Semua worksheet, tabel, dan gambar diperiksa.
+- [ ] Semua worksheet, tabel, cover 2D, mockup buku 3D, dan gambar artikel 3D diperiksa.\n- [ ] Rasio cover 3:4; rasio mockup buku dan gambar artikel 4:3.\n- [ ] Semua aset gambar final berformat WEBP dan dapat dibuka.
 - [ ] Footer, watermark, dan nomor halaman konsisten.
 - [ ] COVER.webp tersedia dan dapat dibuka.
 - [ ] SAMPUL_PRODUK.webp tersedia jika diminta/dibuat.
@@ -675,3 +675,51 @@ Gunakan halaman editorial dengan batas jelas, hierarki judul, paragraf nyaman di
 
 ## 26.5 Konflik
 Instruksi terbaru pengguna untuk proyek saat ini mengesampingkan ketentuan umum yang bertentangan. Standar ini tidak boleh ditafsirkan sebagai kewajiban membuat versi cetak.
+
+
+# BAGIAN 27. STANDAR PRODUKSI GAMBAR EBOOK
+
+Ketentuan ini berlaku untuk setiap ebook baru dan revisi visual, kecuali pengguna memberi instruksi khusus yang lebih baru.
+
+## 27.1 Jenis gambar yang diproduksi
+1. **Cover halaman buku:** gambar cover 2D berwarna, dirancang sebagai sampul depan buku.
+2. **Mockup sampul buku:** visualisasi buku dalam bentuk mockup 3D untuk menampilkan bentuk/kemasan produk buku.
+3. **Gambar artikel:** ilustrasi pendukung materi di dalam bab/artikel. Jika digunakan, buat sebagai visual 3D yang relevan dengan pembahasan, bukan sekadar dekorasi.
+
+## 27.2 Rasio aspek wajib
+- Cover halaman buku 2D berwarna: **3:4 (lebar:tinggi)**.
+- Mockup sampul buku 3D: **4:3 (lebar:tinggi)**.
+- Gambar artikel 3D: **4:3 (lebar:tinggi)**.
+
+Rasio tersebut adalah rasio kanvas gambar. Pastikan objek utama, judul, dan elemen penting berada di dalam area aman dan tidak terpotong. Jangan menukar rasio antarjenis aset.
+
+## 27.3 Format dan penyimpanan
+1. **Semua gambar output wajib berformat WEBP**, termasuk cover, mockup 3D, gambar artikel, ilustrasi tambahan, dan aset visual lain.
+2. Jangan menyerahkan PNG, JPG/JPEG, atau SVG sebagai file gambar final.
+3. Jika alat pembuat gambar menghasilkan format lain, konversikan hasil akhir ke WEBP sebelum menyimpan ke repositori.
+4. Simpan cover, mockup, dan gambar artikel sebagai file aset terpisah di folder proyek; gambar artikel dapat ditempatkan di folder `assets/`.
+5. Gunakan nama file yang jelas dan konsisten, misalnya `COVER.webp`, `MOCKUP_BUKU.webp`, `ARTIKEL_BAB-01-01.webp`, dan seterusnya.
+6. Pastikan file benar-benar memiliki format/ekstensi WEBP, dapat dibuka, dan path relatif yang dipakai EBOOK.html valid. Mengganti nama ekstensi tanpa konversi format tidak diperbolehkan.
+
+## 27.4 Penambahan gambar artikel
+1. Gambar artikel merupakan aset tambahan yang diproduksi untuk memperjelas materi, konsep, proses, contoh, atau studi kasus.
+2. Tentukan kebutuhan gambar dari isi kerangka dan materi; jangan menambahkan gambar secara acak atau hanya untuk memenuhi jumlah.
+3. Tempatkan gambar dekat dengan paragraf/topik yang dijelaskannya.
+4. Setiap gambar harus relevan, memiliki fungsi edukatif, dan tidak mengulang visual lain tanpa alasan.
+5. Gunakan gaya visual 3D yang konsisten dalam satu ebook, dengan komposisi 4:3.
+6. Beri teks alternatif (alt text) yang menjelaskan informasi visual secara ringkas untuk aksesibilitas dan pembaca Text-to-Audio.
+7. Pastikan gambar tidak menggantikan penjelasan penting yang harus tetap tersedia sebagai teks.
+8. Catat nama file dan lokasi penempatan gambar artikel dalam README atau daftar aset proyek.
+
+## 27.5 Pemeriksaan gambar
+Untuk setiap aset gambar, periksa:
+- Jenis aset sesuai (cover 2D, mockup buku 3D, atau gambar artikel 3D).
+- Rasio aspek sesuai ketentuan.
+- Format file benar-benar WEBP.
+- Komposisi, teks, dan objek utama tidak terpotong.
+- Visual relevan, jelas, dan tidak mengandung teks rusak/tidak terbaca.
+- Kualitas cukup baik dan ukuran file dioptimalkan tanpa merusak detail.
+- File dapat dibuka dan path pada HTML benar.
+- Gambar artikel memiliki alt text dan berada dekat materi terkait.
+
+Jika rasio, format, atau tampilan belum dapat diperiksa, tandai BELUM TERVERIFIKASI. Jangan mengklaim aset lulus hanya karena file sudah tersimpan.
