@@ -65,3 +65,11 @@ Skor IBES final tidak diberikan karena beberapa critical gate belum terpenuhi. P
 - Perbarui HTML dengan path aset yang benar.
 - Jalankan browser QA desktop/mobile, periksa 30 halaman, tabel, worksheet, footer, watermark, dan navigasi.
 - Lakukan Self Audit dan Independent Final Audit setelah seluruh aset lengkap.
+
+
+8. REVISI TATA LETAK SETELAH MASUKAN PENGGUNA
+- Footer: diperbaiki. Penyebab awal ditemukan pada selector CSS umum yang menimpa position footer. Layout halaman kini memakai flex kolom; footer memakai margin-top:auto untuk berada di dasar halaman.
+- Daftar sumber pustaka: ditata dengan heading editorial, garis aksen, pengantar, daftar referensi, dan tautan responsif.
+- Profil penulis: ditata sebagai blok profil terpisah dengan kicker, nama penulis, garis aksen, dan paragraf biografi.
+- Isi naskah tidak diubah. Jumlah section tetap 30.
+- Verifikasi struktur HTML/CSS dari repositori: selesai. Visual browser desktop/mobile: belum diverifikasi.
