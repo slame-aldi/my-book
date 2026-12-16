@@ -1,0 +1,45 @@
+METADATA PRODUK — IDEBISNISPRO
+
+Judul:
+Bisnis Laundry Kiloan & Satuan: Panduan Praktis Mulai dari Rumah hingga Punya Ruko
+
+Subjudul:
+Blueprint Lengkap Memulai, Mengelola Operasional, Menghitung HPP, hingga Ekspansi Cabang Tanpa Drama
+
+Penulis:
+Aldian Syahputra
+
+Penerbit:
+IdeBisnisPro
+Tagline: ECOSYSTEM & EDUKASI
+
+Format utama:
+EBOOK.html — HTML digital responsif, semantik, dan ramah pembaca layar/Text-to-Audio.
+
+Jumlah halaman editorial:
+102 halaman (100 halaman kerangka utama + 2 halaman tambahan wajib: Daftar Sumber Pustaka dan Biografi Penulis).
+
+Ringkasan:
+Panduan praktis membangun usaha laundry kiloan dan satuan dari rumah hingga ruko. Pembahasan meliputi pemetaan pasar, pemilihan layanan, peralatan, legalitas dasar, modal, HPP, strategi harga, alur operasional, SOP, penanganan noda dan komplain, pemasaran lokal, Google Business Profile, WhatsApp Business, ekspansi ke ruko, pengelolaan tim, serta roadmap 90 hari.
+
+Daftar Isi Ringkas:
+1. Pembuka dan cara menggunakan ebook (halaman 1–6)
+2. Mindset dan pemetaan pasar (halaman 7–18)
+3. Memulai dari rumah (halaman 19–34)
+4. Modal, HPP, dan strategi harga (halaman 35–48)
+5. SOP operasional anti-komplain (halaman 49–66)
+6. Pemasaran lokal dan akuisisi pelanggan (halaman 67–78)
+7. Dari usaha rumahan menuju ruko dan tim (halaman 79–92)
+8. Roadmap 90 hari, penutup, dan lampiran (halaman 93–100)
+9. Daftar sumber pustaka (halaman 101)
+10. Biografi penulis (halaman 102)
+
+Kata Kunci SEO:
+bisnis laundry, usaha laundry kiloan, laundry satuan, cara membuka usaha laundry, modal usaha laundry, usaha laundry rumahan, HPP laundry, harga laundry per kilo, SOP laundry, manajemen laundry, pemasaran laundry, laundry ruko, bisnis laundry pemula, IdeBisnisPro.
+
+Catatan:
+- Seluruh angka biaya, harga, kapasitas, dan proyeksi merupakan simulasi edukatif dan wajib disesuaikan dengan kondisi lokasi.
+- Periksa kembali regulasi, klasifikasi KBLI, perizinan, ketenagakerjaan, dan ketentuan lingkungan melalui sumber resmi sebelum menjalankan usaha.
+- Prosedur penggunaan bahan kimia harus mengikuti label produk, lembar data keselamatan (SDS), dan pelatihan yang sesuai.
+- PDF tidak dibuat dalam paket ini; Master Prompt Produksi saat ini menetapkan satu output HTML digital kecuali pengguna meminta PDF secara terpisah.
+- Aset ilustrasi WEBP terpisah dan pemeriksaan visual browser lintas perangkat masih menjadi tahap penyelesaian sebelum status siap jual.
