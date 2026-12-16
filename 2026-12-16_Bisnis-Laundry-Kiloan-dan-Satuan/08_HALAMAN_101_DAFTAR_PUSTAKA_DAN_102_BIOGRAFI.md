@@ -97,7 +97,7 @@ Daftar berikut memuat sumber yang digunakan sebagai landasan informasi, pembandi
 - Manual mesin, label bahan, dan SDS harus mengikuti produk serta model yang benar-benar digunakan.
 - Angka dalam contoh dan worksheet merupakan simulasi. Gunakan bukti transaksi dan data lapangan untuk keputusan usaha.
 
-**IdeBisnisPro — ECOSYSTEM & EDUKASI**  
+
 **Footer:** IdeBisnisPro • Bisnis Laundry Kiloan & Satuan | 101
 
 ---
@@ -116,11 +116,7 @@ Melalui karya-karya tulisnya, Aldian Syahputra membagikan sintesis pemikiran dar
 ### Tentang penerbit
 **IdeBisnisPro — ECOSYSTEM & EDUKASI** menghadirkan materi edukasi dan panduan praktis seputar ide produk, pengembangan usaha, pemecahan masalah, serta pengelolaan bisnis.
 
-**IdeBisnisPro — ECOSYSTEM & EDUKASI**
+
 
 **Footer:** IdeBisnisPro • Bisnis Laundry Kiloan & Satuan | 102
 
----
-
-## CATATAN EDITORIAL
-Biografi pada halaman ini disalin dari berkas biografi aldian syahputra.md di repositori, dengan penataan paragraf dan tanda baca seperlunya tanpa menambah klaim biografis baru. Redaksi biografi merupakan materi sumber dari penerbit dan tidak diverifikasi secara independen oleh penyusun ebook. Penerbit perlu memastikan klaim biografi telah disetujui penulis sebelum publikasi komersial.
